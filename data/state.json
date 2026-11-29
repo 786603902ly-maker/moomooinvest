@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T03:22:36.838782Z",
+  "generated_at": "2026-11-29T02:21:43.447373Z",
   "stocks": {
     "AMD": {
       "base_ladder": [
@@ -3175,16 +3175,7 @@
       },
       "name": "Visa",
       "new_triggers_custom_today": [],
-      "new_triggers_sell_today": [
-        {
-          "first_hit_date": "2026-11-27",
-          "id": "sell-429.0-sell-1/5-(30%-above-fair-value-330)",
-          "is_sell": true,
-          "level": 429.0,
-          "note": null,
-          "source": "sell 1/5 (30% above fair value 330)"
-        }
-      ],
+      "new_triggers_sell_today": [],
       "new_triggers_today": [],
       "next_rung": {
         "id": "ma-200+250",
