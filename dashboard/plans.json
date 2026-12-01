@@ -2,12 +2,12 @@
  "currency": "SGD",
  "stocks": {
   "AMD": {
-   "period": "2026-B23",
+   "period": "2026-B24",
    "rungs": [
     {
      "amount": 600.0,
-     "fired": true,
-     "hit": "2026-11-24",
+     "fired": false,
+     "hit": "",
      "id": "low-1",
      "level": 416.532,
      "mult": 1.0,
@@ -112,18 +112,18 @@
      "source": "sell 1/5 (30% above fair value 530)"
     }
    ],
-   "start": "2026-11-16",
+   "start": "2026-11-30",
    "tier": "T3"
   },
   "AMZN": {
-   "period": "2026-B23",
+   "period": "2026-B24",
    "rungs": [
     {
      "amount": 600.0,
-     "fired": true,
-     "hit": "2026-11-20",
+     "fired": false,
+     "hit": "",
      "id": "low-1",
-     "level": 247.5605,
+     "level": 251.7629,
      "mult": 1.0,
      "source": "near 20-day low (+3%)"
     },
@@ -132,7 +132,7 @@
      "fired": false,
      "hit": "",
      "id": "rung-drop-1",
-     "level": 237.2091,
+     "level": 237.2853,
      "mult": 1.5,
      "source": "7% drop"
     },
@@ -141,7 +141,7 @@
      "fired": false,
      "hit": "",
      "id": "rung-drop-2",
-     "level": 220.6045,
+     "level": 220.6754,
      "mult": 2.0,
      "source": "7% drop"
     },
@@ -150,7 +150,7 @@
      "fired": false,
      "hit": "",
      "id": "below-ladder-drop-0",
-     "level": 205.1622,
+     "level": 205.2281,
      "mult": 2.0,
      "source": "7% drop #1"
     },
@@ -159,7 +159,7 @@
      "fired": false,
      "hit": "",
      "id": "below-ladder-drop-1",
-     "level": 190.8008,
+     "level": 190.8622,
      "mult": 2.0,
      "source": "7% drop #2"
     },
@@ -168,7 +168,7 @@
      "fired": false,
      "hit": "",
      "id": "below-ladder-drop-2",
-     "level": 177.4448,
+     "level": 177.5018,
      "mult": 2.0,
      "source": "7% drop #3"
     },
@@ -177,7 +177,7 @@
      "fired": false,
      "hit": "",
      "id": "below-ladder-drop-3",
-     "level": 165.0236,
+     "level": 165.0767,
      "mult": 2.0,
      "source": "7% drop #4"
     },
@@ -186,7 +186,7 @@
      "fired": false,
      "hit": "",
      "id": "below-ladder-drop-4",
-     "level": 153.472,
+     "level": 153.5213,
      "mult": 2.0,
      "source": "7% drop #5"
     },
@@ -195,7 +195,7 @@
      "fired": false,
      "hit": "",
      "id": "below-ladder-drop-5",
-     "level": 142.7289,
+     "level": 142.7748,
      "mult": 2.0,
      "source": "7% drop #6"
     },
@@ -204,7 +204,7 @@
      "fired": false,
      "hit": "",
      "id": "below-ladder-drop-6",
-     "level": 132.7379,
+     "level": 132.7806,
      "mult": 2.0,
      "source": "7% drop #7"
     },
@@ -213,7 +213,7 @@
      "fired": false,
      "hit": "",
      "id": "below-ladder-drop-7",
-     "level": 123.4463,
+     "level": 123.4859,
      "mult": 2.0,
      "source": "7% drop #8"
     }
@@ -226,11 +226,11 @@
      "source": "sell 1/5 (30% above fair value 300)"
     }
    ],
-   "start": "2026-11-16",
+   "start": "2026-11-30",
    "tier": "T3"
   },
   "ASML": {
-   "period": "2026-B23",
+   "period": "2026-B24",
    "rungs": [
     {
      "amount": 600.0,
@@ -340,7 +340,7 @@
      "source": "sell 1/5 (30% above fair value 2050)"
     }
    ],
-   "start": "2026-11-16",
+   "start": "2026-11-30",
    "tier": "T3.5"
   },
   "ASTS": {
@@ -358,23 +358,23 @@
    "tier": "T5"
   },
   "AVGO": {
-   "period": "2026-W48",
+   "period": "2026-W49",
    "rungs": [
     {
      "amount": 600.0,
      "fired": false,
      "hit": "",
-     "id": "trend-start",
-     "level": 291.6015,
+     "id": "low-1",
+     "level": 300.2759,
      "mult": 1.0,
-     "source": "downtrend: 7% below 313.55"
+     "source": "near 20-day low (+3%)"
     },
     {
      "amount": 900.0,
      "fired": false,
      "hit": "",
      "id": "rung-drop-1",
-     "level": 271.1894,
+     "level": 280.4871,
      "mult": 1.5,
      "source": "7% drop"
     },
@@ -383,7 +383,7 @@
      "fired": false,
      "hit": "",
      "id": "rung-drop-2",
-     "level": 252.2061,
+     "level": 260.853,
      "mult": 2.0,
      "source": "7% drop"
     },
@@ -392,7 +392,7 @@
      "fired": false,
      "hit": "",
      "id": "below-ladder-drop-0",
-     "level": 234.5517,
+     "level": 242.5933,
      "mult": 2.0,
      "source": "7% drop #1"
     },
@@ -401,7 +401,7 @@
      "fired": false,
      "hit": "",
      "id": "below-ladder-drop-1",
-     "level": 218.1331,
+     "level": 225.6118,
      "mult": 2.0,
      "source": "7% drop #2"
     },
@@ -410,7 +410,7 @@
      "fired": false,
      "hit": "",
      "id": "below-ladder-drop-2",
-     "level": 202.8637,
+     "level": 209.8189,
      "mult": 2.0,
      "source": "7% drop #3"
     },
@@ -419,7 +419,7 @@
      "fired": false,
      "hit": "",
      "id": "below-ladder-drop-3",
-     "level": 188.6633,
+     "level": 195.1316,
      "mult": 2.0,
      "source": "7% drop #4"
     },
@@ -428,7 +428,7 @@
      "fired": false,
      "hit": "",
      "id": "below-ladder-drop-4",
-     "level": 175.4569,
+     "level": 181.4724,
      "mult": 2.0,
      "source": "7% drop #5"
     },
@@ -437,7 +437,7 @@
      "fired": false,
      "hit": "",
      "id": "below-ladder-drop-5",
-     "level": 163.1749,
+     "level": 168.7693,
      "mult": 2.0,
      "source": "7% drop #6"
     },
@@ -446,7 +446,7 @@
      "fired": false,
      "hit": "",
      "id": "below-ladder-drop-6",
-     "level": 151.7526,
+     "level": 156.9555,
      "mult": 2.0,
      "source": "7% drop #7"
     },
@@ -455,7 +455,7 @@
      "fired": false,
      "hit": "",
      "id": "below-ladder-drop-7",
-     "level": 141.1299,
+     "level": 145.9686,
      "mult": 2.0,
      "source": "7% drop #8"
     }
@@ -468,7 +468,7 @@
      "source": "sell 1/5 (30% above fair value 650)"
     }
    ],
-   "start": "2026-11-23",
+   "start": "2026-11-30",
    "tier": "T1"
   },
   "BRK-B": {
@@ -514,23 +514,23 @@
    "tier": "T5"
   },
   "GOOG": {
-   "period": "2026-B23",
+   "period": "2026-B24",
    "rungs": [
     {
      "amount": 600.0,
      "fired": false,
      "hit": "",
      "id": "trend-start",
-     "level": 261.5718,
+     "level": 271.3554,
      "mult": 1.0,
-     "source": "downtrend: 7% below 281.26"
+     "source": "downtrend: 7% below 291.78"
     },
     {
      "amount": 900.0,
      "fired": false,
      "hit": "",
      "id": "rung-drop-1",
-     "level": 243.2618,
+     "level": 252.3605,
      "mult": 1.5,
      "source": "7% drop"
     },
@@ -539,7 +539,7 @@
      "fired": false,
      "hit": "",
      "id": "rung-drop-2",
-     "level": 226.2334,
+     "level": 234.6953,
      "mult": 2.0,
      "source": "7% drop"
     },
@@ -548,7 +548,7 @@
      "fired": false,
      "hit": "",
      "id": "below-ladder-drop-0",
-     "level": 210.3971,
+     "level": 218.2666,
      "mult": 2.0,
      "source": "7% drop #1"
     },
@@ -557,7 +557,7 @@
      "fired": false,
      "hit": "",
      "id": "below-ladder-drop-1",
-     "level": 195.6693,
+     "level": 202.988,
      "mult": 2.0,
      "source": "7% drop #2"
     },
@@ -566,7 +566,7 @@
      "fired": false,
      "hit": "",
      "id": "below-ladder-drop-2",
-     "level": 181.9724,
+     "level": 188.7788,
      "mult": 2.0,
      "source": "7% drop #3"
     },
@@ -575,7 +575,7 @@
      "fired": false,
      "hit": "",
      "id": "below-ladder-drop-3",
-     "level": 169.2343,
+     "level": 175.5643,
      "mult": 2.0,
      "source": "7% drop #4"
     },
@@ -584,7 +584,7 @@
      "fired": false,
      "hit": "",
      "id": "below-ladder-drop-4",
-     "level": 157.3879,
+     "level": 163.2748,
      "mult": 2.0,
      "source": "7% drop #5"
     },
@@ -593,7 +593,7 @@
      "fired": false,
      "hit": "",
      "id": "below-ladder-drop-5",
-     "level": 146.3708,
+     "level": 151.8456,
      "mult": 2.0,
      "source": "7% drop #6"
     },
@@ -602,7 +602,7 @@
      "fired": false,
      "hit": "",
      "id": "below-ladder-drop-6",
-     "level": 136.1248,
+     "level": 141.2164,
      "mult": 2.0,
      "source": "7% drop #7"
     },
@@ -611,7 +611,7 @@
      "fired": false,
      "hit": "",
      "id": "below-ladder-drop-7",
-     "level": 126.5961,
+     "level": 131.3312,
      "mult": 2.0,
      "source": "7% drop #8"
     }
@@ -624,7 +624,7 @@
      "source": "sell 1/5 (30% above fair value 433)"
     }
    ],
-   "start": "2026-11-16",
+   "start": "2026-11-30",
    "tier": "T3"
   },
   "GRAB": {
@@ -662,14 +662,14 @@
    "tier": "T9"
   },
   "IGV": {
-   "period": "2026-B23",
+   "period": "2026-B24",
    "rungs": [
     {
      "amount": 600.0,
-     "fired": true,
-     "hit": "2026-11-16",
+     "fired": false,
+     "hit": "",
      "id": "low-1",
-     "level": 101.8464,
+     "level": 94.4098,
      "mult": 1.0,
      "source": "near 20-day low (+3%)"
     },
@@ -678,7 +678,7 @@
      "fired": false,
      "hit": "",
      "id": "low-2",
-     "level": 91.66,
+     "level": 91.5775,
      "mult": 1.5,
      "source": "20-day low"
     },
@@ -687,7 +687,7 @@
      "fired": false,
      "hit": "",
      "id": "low-3",
-     "level": 85.2438,
+     "level": 85.1671,
      "mult": 2.0,
      "source": "7% drop"
     },
@@ -696,7 +696,7 @@
      "fired": false,
      "hit": "",
      "id": "below-ladder-drop-0",
-     "level": 79.2767,
+     "level": 79.2054,
      "mult": 2.0,
      "source": "7% drop #1"
     },
@@ -705,7 +705,7 @@
      "fired": false,
      "hit": "",
      "id": "below-ladder-drop-1",
-     "level": 73.7274,
+     "level": 73.661,
      "mult": 2.0,
      "source": "7% drop #2"
     },
@@ -714,7 +714,7 @@
      "fired": false,
      "hit": "",
      "id": "below-ladder-drop-2",
-     "level": 68.5664,
+     "level": 68.5048,
      "mult": 2.0,
      "source": "7% drop #3"
     },
@@ -723,7 +723,7 @@
      "fired": false,
      "hit": "",
      "id": "below-ladder-drop-3",
-     "level": 63.7668,
+     "level": 63.7094,
      "mult": 2.0,
      "source": "7% drop #4"
     },
@@ -732,7 +732,7 @@
      "fired": false,
      "hit": "",
      "id": "below-ladder-drop-4",
-     "level": 59.3031,
+     "level": 59.2498,
      "mult": 2.0,
      "source": "7% drop #5"
     },
@@ -741,7 +741,7 @@
      "fired": false,
      "hit": "",
      "id": "below-ladder-drop-5",
-     "level": 55.1519,
+     "level": 55.1023,
      "mult": 2.0,
      "source": "7% drop #6"
     },
@@ -750,7 +750,7 @@
      "fired": false,
      "hit": "",
      "id": "below-ladder-drop-6",
-     "level": 51.2913,
+     "level": 51.2451,
      "mult": 2.0,
      "source": "7% drop #7"
     },
@@ -759,24 +759,24 @@
      "fired": false,
      "hit": "",
      "id": "below-ladder-drop-7",
-     "level": 47.7009,
+     "level": 47.658,
      "mult": 2.0,
      "source": "7% drop #8"
     }
    ],
    "sells": [],
-   "start": "2026-11-16",
+   "start": "2026-11-30",
    "tier": "T2"
   },
   "META": {
-   "period": "2026-B23",
+   "period": "2026-B24",
    "rungs": [
     {
      "amount": 600.0,
-     "fired": true,
-     "hit": "2026-11-17",
+     "fired": false,
+     "hit": "",
      "id": "low-1",
-     "level": 623.2324,
+     "level": 577.6652,
      "mult": 1.0,
      "source": "near 20-day low (+3%)"
     },
@@ -785,7 +785,7 @@
      "fired": false,
      "hit": "",
      "id": "low-2",
-     "level": 560.84,
+     "level": 560.3352,
      "mult": 1.5,
      "source": "20-day low"
     },
@@ -794,7 +794,7 @@
      "fired": false,
      "hit": "",
      "id": "low-3",
-     "level": 521.5812,
+     "level": 521.1117,
      "mult": 2.0,
      "source": "7% drop"
     },
@@ -803,7 +803,7 @@
      "fired": false,
      "hit": "",
      "id": "below-ladder-drop-0",
-     "level": 485.0705,
+     "level": 484.6339,
      "mult": 2.0,
      "source": "7% drop #1"
     },
@@ -812,7 +812,7 @@
      "fired": false,
      "hit": "",
      "id": "below-ladder-drop-1",
-     "level": 451.1156,
+     "level": 450.7095,
      "mult": 2.0,
      "source": "7% drop #2"
     },
@@ -821,7 +821,7 @@
      "fired": false,
      "hit": "",
      "id": "below-ladder-drop-2",
-     "level": 419.5375,
+     "level": 419.1598,
      "mult": 2.0,
      "source": "7% drop #3"
     },
@@ -830,7 +830,7 @@
      "fired": false,
      "hit": "",
      "id": "below-ladder-drop-3",
-     "level": 390.1699,
+     "level": 389.8187,
      "mult": 2.0,
      "source": "7% drop #4"
     },
@@ -839,7 +839,7 @@
      "fired": false,
      "hit": "",
      "id": "below-ladder-drop-4",
-     "level": 362.858,
+     "level": 362.5313,
      "mult": 2.0,
      "source": "7% drop #5"
     },
@@ -848,7 +848,7 @@
      "fired": false,
      "hit": "",
      "id": "below-ladder-drop-5",
-     "level": 337.4579,
+     "level": 337.1542,
      "mult": 2.0,
      "source": "7% drop #6"
     },
@@ -857,7 +857,7 @@
      "fired": false,
      "hit": "",
      "id": "below-ladder-drop-6",
-     "level": 313.8359,
+     "level": 313.5534,
      "mult": 2.0,
      "source": "7% drop #7"
     },
@@ -866,7 +866,7 @@
      "fired": false,
      "hit": "",
      "id": "below-ladder-drop-7",
-     "level": 291.8674,
+     "level": 291.6046,
      "mult": 2.0,
      "source": "7% drop #8"
     }
@@ -879,18 +879,18 @@
      "source": "sell 1/5 (30% above fair value 850)"
     }
    ],
-   "start": "2026-11-16",
+   "start": "2026-11-30",
    "tier": "T2"
   },
   "MSFT": {
-   "period": "2026-B23",
+   "period": "2026-B24",
    "rungs": [
     {
      "amount": 600.0,
-     "fired": false,
-     "hit": "",
+     "fired": true,
+     "hit": "2026-11-30",
      "id": "ma-100",
-     "level": 481.7676,
+     "level": 492.0011,
      "mult": 1.0,
      "source": "100"
     },
@@ -899,7 +899,7 @@
      "fired": false,
      "hit": "",
      "id": "rung-drop-1",
-     "level": 448.0439,
+     "level": 457.561,
      "mult": 1.5,
      "source": "7% drop"
     },
@@ -908,7 +908,7 @@
      "fired": false,
      "hit": "",
      "id": "rung-drop-2",
-     "level": 416.6808,
+     "level": 425.5318,
      "mult": 2.0,
      "source": "7% drop"
     },
@@ -917,7 +917,7 @@
      "fired": false,
      "hit": "",
      "id": "below-ladder-drop-0",
-     "level": 387.5131,
+     "level": 395.7446,
      "mult": 2.0,
      "source": "7% drop #1"
     },
@@ -926,7 +926,7 @@
      "fired": false,
      "hit": "",
      "id": "below-ladder-drop-1",
-     "level": 360.3872,
+     "level": 368.0425,
      "mult": 2.0,
      "source": "7% drop #2"
     },
@@ -935,7 +935,7 @@
      "fired": false,
      "hit": "",
      "id": "below-ladder-drop-2",
-     "level": 335.1601,
+     "level": 342.2795,
      "mult": 2.0,
      "source": "7% drop #3"
     },
@@ -944,7 +944,7 @@
      "fired": false,
      "hit": "",
      "id": "below-ladder-drop-3",
-     "level": 311.6989,
+     "level": 318.3199,
      "mult": 2.0,
      "source": "7% drop #4"
     },
@@ -953,7 +953,7 @@
      "fired": false,
      "hit": "",
      "id": "below-ladder-drop-4",
-     "level": 289.88,
+     "level": 296.0375,
      "mult": 2.0,
      "source": "7% drop #5"
     },
@@ -962,7 +962,7 @@
      "fired": false,
      "hit": "",
      "id": "below-ladder-drop-5",
-     "level": 269.5884,
+     "level": 275.3149,
      "mult": 2.0,
      "source": "7% drop #6"
     },
@@ -971,7 +971,7 @@
      "fired": false,
      "hit": "",
      "id": "below-ladder-drop-6",
-     "level": 250.7172,
+     "level": 256.0429,
      "mult": 2.0,
      "source": "7% drop #7"
     },
@@ -980,7 +980,7 @@
      "fired": false,
      "hit": "",
      "id": "below-ladder-drop-7",
-     "level": 233.167,
+     "level": 238.1199,
      "mult": 2.0,
      "source": "7% drop #8"
     }
@@ -993,36 +993,36 @@
      "source": "sell 1/5 (30% above fair value 600)"
     }
    ],
-   "start": "2026-11-16",
+   "start": "2026-11-30",
    "tier": "T2"
   },
   "NBIS": {
-   "period": "2026-B23",
+   "period": "2026-B24",
    "rungs": [
     {
      "amount": 600.0,
-     "fired": true,
-     "hit": "2026-11-20",
-     "id": "low-1",
-     "level": 83.7493,
+     "fired": false,
+     "hit": "",
+     "id": "trend-start",
+     "level": 77.8868,
      "mult": 1.0,
-     "source": "near 20-day low (+3%)"
+     "source": "downtrend: 7% below 83.75"
     },
     {
      "amount": 900.0,
      "fired": false,
      "hit": "",
-     "id": "low-2",
-     "level": 81.2368,
+     "id": "rung-drop-1",
+     "level": 72.4347,
      "mult": 1.5,
-     "source": "20-day low"
+     "source": "7% drop"
     },
     {
      "amount": 1200.0,
      "fired": false,
      "hit": "",
-     "id": "low-3",
-     "level": 75.5502,
+     "id": "rung-drop-2",
+     "level": 67.3643,
      "mult": 2.0,
      "source": "7% drop"
     },
@@ -1031,7 +1031,7 @@
      "fired": false,
      "hit": "",
      "id": "below-ladder-drop-0",
-     "level": 70.2617,
+     "level": 62.6488,
      "mult": 2.0,
      "source": "7% drop #1"
     },
@@ -1040,7 +1040,7 @@
      "fired": false,
      "hit": "",
      "id": "below-ladder-drop-1",
-     "level": 65.3434,
+     "level": 58.2634,
      "mult": 2.0,
      "source": "7% drop #2"
     },
@@ -1049,7 +1049,7 @@
      "fired": false,
      "hit": "",
      "id": "below-ladder-drop-2",
-     "level": 60.7693,
+     "level": 54.1849,
      "mult": 2.0,
      "source": "7% drop #3"
     },
@@ -1058,7 +1058,7 @@
      "fired": false,
      "hit": "",
      "id": "below-ladder-drop-3",
-     "level": 56.5155,
+     "level": 50.392,
      "mult": 2.0,
      "source": "7% drop #4"
     },
@@ -1067,7 +1067,7 @@
      "fired": false,
      "hit": "",
      "id": "below-ladder-drop-4",
-     "level": 52.5594,
+     "level": 46.8646,
      "mult": 2.0,
      "source": "7% drop #5"
     },
@@ -1076,7 +1076,7 @@
      "fired": false,
      "hit": "",
      "id": "below-ladder-drop-5",
-     "level": 48.8802,
+     "level": 43.584,
      "mult": 2.0,
      "source": "7% drop #6"
     },
@@ -1085,7 +1085,7 @@
      "fired": false,
      "hit": "",
      "id": "below-ladder-drop-6",
-     "level": 45.4586,
+     "level": 40.5332,
      "mult": 2.0,
      "source": "7% drop #7"
     },
@@ -1094,7 +1094,7 @@
      "fired": false,
      "hit": "",
      "id": "below-ladder-drop-7",
-     "level": 42.2765,
+     "level": 37.6958,
      "mult": 2.0,
      "source": "7% drop #8"
     }
@@ -1107,7 +1107,7 @@
      "source": "sell 1/5 (30% above fair value 150)"
     }
    ],
-   "start": "2026-11-16",
+   "start": "2026-11-30",
    "tier": "T3.5"
   },
   "NU": {
@@ -1125,32 +1125,32 @@
    "tier": "T9"
   },
   "NVDA": {
-   "period": "2026-W48",
+   "period": "2026-W49",
    "rungs": [
     {
      "amount": 600.0,
      "fired": false,
      "hit": "",
-     "id": "trend-start",
-     "level": 120.2452,
+     "id": "low-1",
+     "level": 129.2959,
      "mult": 1.0,
-     "source": "downtrend: 7% below 129.30"
+     "source": "near 20-day low (+3%)"
     },
     {
      "amount": 900.0,
      "fired": false,
      "hit": "",
-     "id": "rung-drop-1",
-     "level": 111.828,
+     "id": "low-2",
+     "level": 125.417,
      "mult": 1.5,
-     "source": "7% drop"
+     "source": "20-day low"
     },
     {
      "amount": 1200.0,
      "fired": false,
      "hit": "",
-     "id": "rung-drop-2",
-     "level": 104.0001,
+     "id": "low-3",
+     "level": 116.6378,
      "mult": 2.0,
      "source": "7% drop"
     },
@@ -1159,7 +1159,7 @@
      "fired": false,
      "hit": "",
      "id": "below-ladder-drop-0",
-     "level": 96.7201,
+     "level": 108.4732,
      "mult": 2.0,
      "source": "7% drop #1"
     },
@@ -1168,7 +1168,7 @@
      "fired": false,
      "hit": "",
      "id": "below-ladder-drop-1",
-     "level": 89.9497,
+     "level": 100.88,
      "mult": 2.0,
      "source": "7% drop #2"
     },
@@ -1177,7 +1177,7 @@
      "fired": false,
      "hit": "",
      "id": "below-ladder-drop-2",
-     "level": 83.6532,
+     "level": 93.8184,
      "mult": 2.0,
      "source": "7% drop #3"
     },
@@ -1186,7 +1186,7 @@
      "fired": false,
      "hit": "",
      "id": "below-ladder-drop-3",
-     "level": 77.7975,
+     "level": 87.2511,
      "mult": 2.0,
      "source": "7% drop #4"
     },
@@ -1195,7 +1195,7 @@
      "fired": false,
      "hit": "",
      "id": "below-ladder-drop-4",
-     "level": 72.3517,
+     "level": 81.1436,
      "mult": 2.0,
      "source": "7% drop #5"
     },
@@ -1204,7 +1204,7 @@
      "fired": false,
      "hit": "",
      "id": "below-ladder-drop-5",
-     "level": 67.287,
+     "level": 75.4635,
      "mult": 2.0,
      "source": "7% drop #6"
     },
@@ -1213,7 +1213,7 @@
      "fired": false,
      "hit": "",
      "id": "below-ladder-drop-6",
-     "level": 62.577,
+     "level": 70.1811,
      "mult": 2.0,
      "source": "7% drop #7"
     },
@@ -1222,7 +1222,7 @@
      "fired": false,
      "hit": "",
      "id": "below-ladder-drop-7",
-     "level": 58.1966,
+     "level": 65.2684,
      "mult": 2.0,
      "source": "7% drop #8"
     }
@@ -1235,7 +1235,7 @@
      "source": "sell 1/5 (30% above fair value 280)"
     }
    ],
-   "start": "2026-11-23",
+   "start": "2026-11-30",
    "tier": "T1"
   },
   "OSCR": {
@@ -1253,14 +1253,14 @@
    "tier": "T5"
   },
   "PLTR": {
-   "period": "2026-B23",
+   "period": "2026-B24",
    "rungs": [
     {
      "amount": 600.0,
-     "fired": true,
-     "hit": "2026-11-17",
+     "fired": false,
+     "hit": "",
      "id": "low-1",
-     "level": 159.6397,
+     "level": 147.7947,
      "mult": 1.0,
      "source": "near 20-day low (+3%)"
     },
@@ -1269,7 +1269,7 @@
      "fired": false,
      "hit": "",
      "id": "low-2",
-     "level": 143.49,
+     "level": 143.3609,
      "mult": 1.5,
      "source": "20-day low"
     },
@@ -1278,7 +1278,7 @@
      "fired": false,
      "hit": "",
      "id": "low-3",
-     "level": 133.4457,
+     "level": 133.3256,
      "mult": 2.0,
      "source": "7% drop"
     },
@@ -1287,7 +1287,7 @@
      "fired": false,
      "hit": "",
      "id": "below-ladder-drop-0",
-     "level": 124.1045,
+     "level": 123.9928,
      "mult": 2.0,
      "source": "7% drop #1"
     },
@@ -1296,7 +1296,7 @@
      "fired": false,
      "hit": "",
      "id": "below-ladder-drop-1",
-     "level": 115.4172,
+     "level": 115.3133,
      "mult": 2.0,
      "source": "7% drop #2"
     },
@@ -1305,7 +1305,7 @@
      "fired": false,
      "hit": "",
      "id": "below-ladder-drop-2",
-     "level": 107.338,
+     "level": 107.2414,
      "mult": 2.0,
      "source": "7% drop #3"
     },
@@ -1314,7 +1314,7 @@
      "fired": false,
      "hit": "",
      "id": "below-ladder-drop-3",
-     "level": 99.8243,
+     "level": 99.7345,
      "mult": 2.0,
      "source": "7% drop #4"
     },
@@ -1323,7 +1323,7 @@
      "fired": false,
      "hit": "",
      "id": "below-ladder-drop-4",
-     "level": 92.8366,
+     "level": 92.7531,
      "mult": 2.0,
      "source": "7% drop #5"
     },
@@ -1332,7 +1332,7 @@
      "fired": false,
      "hit": "",
      "id": "below-ladder-drop-5",
-     "level": 86.3381,
+     "level": 86.2604,
      "mult": 2.0,
      "source": "7% drop #6"
     },
@@ -1341,7 +1341,7 @@
      "fired": false,
      "hit": "",
      "id": "below-ladder-drop-6",
-     "level": 80.2944,
+     "level": 80.2221,
      "mult": 2.0,
      "source": "7% drop #7"
     },
@@ -1350,7 +1350,7 @@
      "fired": false,
      "hit": "",
      "id": "below-ladder-drop-7",
-     "level": 74.6738,
+     "level": 74.6066,
      "mult": 2.0,
      "source": "7% drop #8"
     }
@@ -1363,7 +1363,7 @@
      "source": "sell 1/5 (30% above fair value 153)"
     }
    ],
-   "start": "2026-11-16",
+   "start": "2026-11-30",
    "tier": "T2"
   },
   "PYPL": {
@@ -1381,32 +1381,32 @@
    "tier": "T9"
   },
   "RKLB": {
-   "period": "2026-B23",
+   "period": "2026-B24",
    "rungs": [
     {
      "amount": 600.0,
      "fired": false,
      "hit": "",
-     "id": "trend-start",
-     "level": 44.0538,
+     "id": "low-1",
+     "level": 46.7826,
      "mult": 1.0,
-     "source": "downtrend: 7% below 47.37"
+     "source": "near 20-day low (+3%)"
     },
     {
      "amount": 900.0,
      "fired": false,
      "hit": "",
-     "id": "rung-drop-1",
-     "level": 40.97,
+     "id": "low-2",
+     "level": 45.3791,
      "mult": 1.5,
-     "source": "7% drop"
+     "source": "20-day low"
     },
     {
      "amount": 1200.0,
      "fired": false,
      "hit": "",
-     "id": "rung-drop-2",
-     "level": 38.1021,
+     "id": "low-3",
+     "level": 42.2026,
      "mult": 2.0,
      "source": "7% drop"
     },
@@ -1415,7 +1415,7 @@
      "fired": false,
      "hit": "",
      "id": "below-ladder-drop-0",
-     "level": 35.435,
+     "level": 39.2484,
      "mult": 2.0,
      "source": "7% drop #1"
     },
@@ -1424,7 +1424,7 @@
      "fired": false,
      "hit": "",
      "id": "below-ladder-drop-1",
-     "level": 32.9545,
+     "level": 36.501,
      "mult": 2.0,
      "source": "7% drop #2"
     },
@@ -1433,7 +1433,7 @@
      "fired": false,
      "hit": "",
      "id": "below-ladder-drop-2",
-     "level": 30.6477,
+     "level": 33.946,
      "mult": 2.0,
      "source": "7% drop #3"
     },
@@ -1442,7 +1442,7 @@
      "fired": false,
      "hit": "",
      "id": "below-ladder-drop-3",
-     "level": 28.5024,
+     "level": 31.5697,
      "mult": 2.0,
      "source": "7% drop #4"
     },
@@ -1451,7 +1451,7 @@
      "fired": false,
      "hit": "",
      "id": "below-ladder-drop-4",
-     "level": 26.5072,
+     "level": 29.3599,
      "mult": 2.0,
      "source": "7% drop #5"
     },
@@ -1460,7 +1460,7 @@
      "fired": false,
      "hit": "",
      "id": "below-ladder-drop-5",
-     "level": 24.6517,
+     "level": 27.3047,
      "mult": 2.0,
      "source": "7% drop #6"
     },
@@ -1469,7 +1469,7 @@
      "fired": false,
      "hit": "",
      "id": "below-ladder-drop-6",
-     "level": 22.9261,
+     "level": 25.3933,
      "mult": 2.0,
      "source": "7% drop #7"
     },
@@ -1478,7 +1478,7 @@
      "fired": false,
      "hit": "",
      "id": "below-ladder-drop-7",
-     "level": 21.3212,
+     "level": 23.6158,
      "mult": 2.0,
      "source": "7% drop #8"
     }
@@ -1491,7 +1491,7 @@
      "source": "sell 1/5 (30% above fair value 77.2)"
     }
    ],
-   "start": "2026-11-16",
+   "start": "2026-11-30",
    "tier": "T3"
   },
   "SOFI": {
@@ -1509,23 +1509,23 @@
    "tier": "T5"
   },
   "TSM": {
-   "period": "2026-W48",
+   "period": "2026-W49",
    "rungs": [
     {
      "amount": 600.0,
      "fired": false,
      "hit": "",
-     "id": "trend-start",
-     "level": 305.2923,
+     "id": "low-1",
+     "level": 328.2713,
      "mult": 1.0,
-     "source": "downtrend: 7% below 328.27"
+     "source": "near 20-day low (+3%)"
     },
     {
      "amount": 900.0,
      "fired": false,
      "hit": "",
      "id": "rung-drop-1",
-     "level": 283.9218,
+     "level": 316.0085,
      "mult": 1.5,
      "source": "7% drop"
     },
@@ -1534,7 +1534,7 @@
      "fired": false,
      "hit": "",
      "id": "rung-drop-2",
-     "level": 264.0473,
+     "level": 293.8879,
      "mult": 2.0,
      "source": "7% drop"
     },
@@ -1543,7 +1543,7 @@
      "fired": false,
      "hit": "",
      "id": "below-ladder-drop-0",
-     "level": 245.564,
+     "level": 273.3157,
      "mult": 2.0,
      "source": "7% drop #1"
     },
@@ -1552,7 +1552,7 @@
      "fired": false,
      "hit": "",
      "id": "below-ladder-drop-1",
-     "level": 228.3745,
+     "level": 254.1836,
      "mult": 2.0,
      "source": "7% drop #2"
     },
@@ -1561,7 +1561,7 @@
      "fired": false,
      "hit": "",
      "id": "below-ladder-drop-2",
-     "level": 212.3883,
+     "level": 236.3908,
      "mult": 2.0,
      "source": "7% drop #3"
     },
@@ -1570,7 +1570,7 @@
      "fired": false,
      "hit": "",
      "id": "below-ladder-drop-3",
-     "level": 197.5211,
+     "level": 219.8434,
      "mult": 2.0,
      "source": "7% drop #4"
     },
@@ -1579,7 +1579,7 @@
      "fired": false,
      "hit": "",
      "id": "below-ladder-drop-4",
-     "level": 183.6946,
+     "level": 204.4544,
      "mult": 2.0,
      "source": "7% drop #5"
     },
@@ -1588,7 +1588,7 @@
      "fired": false,
      "hit": "",
      "id": "below-ladder-drop-5",
-     "level": 170.836,
+     "level": 190.1426,
      "mult": 2.0,
      "source": "7% drop #6"
     },
@@ -1597,7 +1597,7 @@
      "fired": false,
      "hit": "",
      "id": "below-ladder-drop-6",
-     "level": 158.8775,
+     "level": 176.8326,
      "mult": 2.0,
      "source": "7% drop #7"
     },
@@ -1606,7 +1606,7 @@
      "fired": false,
      "hit": "",
      "id": "below-ladder-drop-7",
-     "level": 147.7561,
+     "level": 164.4543,
      "mult": 2.0,
      "source": "7% drop #8"
     }
@@ -1619,18 +1619,18 @@
      "source": "sell 1/5 (30% above fair value 534)"
     }
    ],
-   "start": "2026-11-23",
+   "start": "2026-11-30",
    "tier": "T1"
   },
   "V": {
-   "period": "2026-B23",
+   "period": "2026-B24",
    "rungs": [
     {
      "amount": 600.0,
      "fired": false,
      "hit": "",
      "id": "ma-200+250",
-     "level": 346.5614,
+     "level": 350.0934,
      "mult": 1.0,
      "source": "200+250"
     },
@@ -1639,7 +1639,7 @@
      "fired": false,
      "hit": "",
      "id": "rung-drop-1",
-     "level": 329.2333,
+     "level": 332.5887,
      "mult": 1.5,
      "source": "5% drop"
     },
@@ -1648,7 +1648,7 @@
      "fired": false,
      "hit": "",
      "id": "rung-drop-2",
-     "level": 312.7717,
+     "level": 315.9593,
      "mult": 2.0,
      "source": "5% drop"
     },
@@ -1657,7 +1657,7 @@
      "fired": false,
      "hit": "",
      "id": "below-ladder-drop-0",
-     "level": 297.1331,
+     "level": 300.1613,
      "mult": 2.0,
      "source": "5% drop #1"
     },
@@ -1666,7 +1666,7 @@
      "fired": false,
      "hit": "",
      "id": "below-ladder-drop-1",
-     "level": 282.2765,
+     "level": 285.1533,
      "mult": 2.0,
      "source": "5% drop #2"
     },
@@ -1675,7 +1675,7 @@
      "fired": false,
      "hit": "",
      "id": "below-ladder-drop-2",
-     "level": 268.1626,
+     "level": 270.8956,
      "mult": 2.0,
      "source": "5% drop #3"
     },
@@ -1684,7 +1684,7 @@
      "fired": false,
      "hit": "",
      "id": "below-ladder-drop-3",
-     "level": 254.7545,
+     "level": 257.3508,
      "mult": 2.0,
      "source": "5% drop #4"
     },
@@ -1693,7 +1693,7 @@
      "fired": false,
      "hit": "",
      "id": "below-ladder-drop-4",
-     "level": 242.0168,
+     "level": 244.4833,
      "mult": 2.0,
      "source": "5% drop #5"
     },
@@ -1702,7 +1702,7 @@
      "fired": false,
      "hit": "",
      "id": "below-ladder-drop-5",
-     "level": 229.9159,
+     "level": 232.2591,
      "mult": 2.0,
      "source": "5% drop #6"
     },
@@ -1711,7 +1711,7 @@
      "fired": false,
      "hit": "",
      "id": "below-ladder-drop-6",
-     "level": 218.4201,
+     "level": 220.6462,
      "mult": 2.0,
      "source": "5% drop #7"
     },
@@ -1720,7 +1720,7 @@
      "fired": false,
      "hit": "",
      "id": "below-ladder-drop-7",
-     "level": 207.4991,
+     "level": 209.6139,
      "mult": 2.0,
      "source": "5% drop #8"
     },
@@ -1729,7 +1729,7 @@
      "fired": false,
      "hit": "",
      "id": "below-ladder-drop-8",
-     "level": 197.1242,
+     "level": 199.1332,
      "mult": 2.0,
      "source": "5% drop #9"
     },
@@ -1738,7 +1738,7 @@
      "fired": false,
      "hit": "",
      "id": "below-ladder-drop-9",
-     "level": 187.268,
+     "level": 189.1765,
      "mult": 2.0,
      "source": "5% drop #10"
     }
@@ -1751,7 +1751,7 @@
      "source": "sell 1/5 (30% above fair value 330)"
     }
    ],
-   "start": "2026-11-16",
+   "start": "2026-11-30",
    "tier": "T3.5"
   },
   "VITL": {
@@ -1775,14 +1775,14 @@
    "tier": "T9"
   },
   "XLV": {
-   "period": "2026-B23",
+   "period": "2026-B24",
    "rungs": [
     {
      "amount": 600.0,
      "fired": false,
      "hit": "",
      "id": "ma-200+250",
-     "level": 159.8726,
+     "level": 160.9382,
      "mult": 1.0,
      "source": "200+250"
     },
@@ -1791,7 +1791,7 @@
      "fired": false,
      "hit": "",
      "id": "rung-drop-1",
-     "level": 151.879,
+     "level": 152.8913,
      "mult": 1.5,
      "source": "5% drop"
     },
@@ -1800,7 +1800,7 @@
      "fired": false,
      "hit": "",
      "id": "rung-drop-2",
-     "level": 144.285,
+     "level": 145.2467,
      "mult": 2.0,
      "source": "5% drop"
     },
@@ -1809,7 +1809,7 @@
      "fired": false,
      "hit": "",
      "id": "below-ladder-drop-0",
-     "level": 137.0708,
+     "level": 137.9844,
      "mult": 2.0,
      "source": "5% drop #1"
     },
@@ -1818,7 +1818,7 @@
      "fired": false,
      "hit": "",
      "id": "below-ladder-drop-1",
-     "level": 130.2172,
+     "level": 131.0851,
      "mult": 2.0,
      "source": "5% drop #2"
     },
@@ -1827,7 +1827,7 @@
      "fired": false,
      "hit": "",
      "id": "below-ladder-drop-2",
-     "level": 123.7064,
+     "level": 124.5309,
      "mult": 2.0,
      "source": "5% drop #3"
     },
@@ -1836,7 +1836,7 @@
      "fired": false,
      "hit": "",
      "id": "below-ladder-drop-3",
-     "level": 117.521,
+     "level": 118.3043,
      "mult": 2.0,
      "source": "5% drop #4"
     },
@@ -1845,7 +1845,7 @@
      "fired": false,
      "hit": "",
      "id": "below-ladder-drop-4",
-     "level": 111.645,
+     "level": 112.3891,
      "mult": 2.0,
      "source": "5% drop #5"
     },
@@ -1854,7 +1854,7 @@
      "fired": false,
      "hit": "",
      "id": "below-ladder-drop-5",
-     "level": 106.0627,
+     "level": 106.7697,
      "mult": 2.0,
      "source": "5% drop #6"
     },
@@ -1863,7 +1863,7 @@
      "fired": false,
      "hit": "",
      "id": "below-ladder-drop-6",
-     "level": 100.7596,
+     "level": 101.4312,
      "mult": 2.0,
      "source": "5% drop #7"
     },
@@ -1872,7 +1872,7 @@
      "fired": false,
      "hit": "",
      "id": "below-ladder-drop-7",
-     "level": 95.7216,
+     "level": 96.3596,
      "mult": 2.0,
      "source": "5% drop #8"
     },
@@ -1881,7 +1881,7 @@
      "fired": false,
      "hit": "",
      "id": "below-ladder-drop-8",
-     "level": 90.9355,
+     "level": 91.5416,
      "mult": 2.0,
      "source": "5% drop #9"
     },
@@ -1890,13 +1890,13 @@
      "fired": false,
      "hit": "",
      "id": "below-ladder-drop-9",
-     "level": 86.3888,
+     "level": 86.9646,
      "mult": 2.0,
      "source": "5% drop #10"
     }
    ],
    "sells": [],
-   "start": "2026-11-16",
+   "start": "2026-11-30",
    "tier": "T3.5"
   }
  }
