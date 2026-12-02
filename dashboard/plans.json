@@ -344,7 +344,7 @@
    "tier": "T3.5"
   },
   "ASTS": {
-   "period": "2026-11",
+   "period": "2026-12",
    "rungs": [],
    "sells": [
     {
@@ -354,7 +354,7 @@
      "source": "sell all"
     }
    ],
-   "start": "2026-11-01",
+   "start": "2026-12-01",
    "tier": "T5"
   },
   "AVGO": {
@@ -472,7 +472,7 @@
    "tier": "T1"
   },
   "BRK-B": {
-   "period": "2026-11",
+   "period": "2026-12",
    "rungs": [],
    "sells": [
     {
@@ -482,11 +482,11 @@
      "source": "sell half"
     }
    ],
-   "start": "2026-11-01",
+   "start": "2026-12-01",
    "tier": "T9"
   },
   "DUOL": {
-   "period": "2026-11",
+   "period": "2026-12",
    "rungs": [],
    "sells": [
     {
@@ -496,11 +496,11 @@
      "source": "sell all"
     }
    ],
-   "start": "2026-11-01",
+   "start": "2026-12-01",
    "tier": "T9"
   },
   "FXI": {
-   "period": "2026-11",
+   "period": "2026-12",
    "rungs": [],
    "sells": [
     {
@@ -510,7 +510,7 @@
      "source": "sell all"
     }
    ],
-   "start": "2026-11-01",
+   "start": "2026-12-01",
    "tier": "T5"
   },
   "GOOG": {
@@ -628,7 +628,7 @@
    "tier": "T3"
   },
   "GRAB": {
-   "period": "2026-11",
+   "period": "2026-12",
    "rungs": [],
    "sells": [
     {
@@ -638,11 +638,11 @@
      "source": "sell half"
     }
    ],
-   "start": "2026-11-01",
+   "start": "2026-12-01",
    "tier": "T5"
   },
   "HIMS": {
-   "period": "2026-11",
+   "period": "2026-12",
    "rungs": [],
    "sells": [
     {
@@ -658,7 +658,7 @@
      "source": "sell half"
     }
    ],
-   "start": "2026-11-01",
+   "start": "2026-12-01",
    "tier": "T9"
   },
   "IGV": {
@@ -1111,7 +1111,7 @@
    "tier": "T3.5"
   },
   "NU": {
-   "period": "2026-11",
+   "period": "2026-12",
    "rungs": [],
    "sells": [
     {
@@ -1121,7 +1121,7 @@
      "source": "sell all"
     }
    ],
-   "start": "2026-11-01",
+   "start": "2026-12-01",
    "tier": "T9"
   },
   "NVDA": {
@@ -1239,7 +1239,7 @@
    "tier": "T1"
   },
   "OSCR": {
-   "period": "2026-11",
+   "period": "2026-12",
    "rungs": [],
    "sells": [
     {
@@ -1249,7 +1249,7 @@
      "source": "sell all"
     }
    ],
-   "start": "2026-11-01",
+   "start": "2026-12-01",
    "tier": "T5"
   },
   "PLTR": {
@@ -1367,7 +1367,7 @@
    "tier": "T2"
   },
   "PYPL": {
-   "period": "2026-11",
+   "period": "2026-12",
    "rungs": [],
    "sells": [
     {
@@ -1377,7 +1377,7 @@
      "source": "sell half"
     }
    ],
-   "start": "2026-11-01",
+   "start": "2026-12-01",
    "tier": "T9"
   },
   "RKLB": {
@@ -1495,7 +1495,7 @@
    "tier": "T3"
   },
   "SOFI": {
-   "period": "2026-11",
+   "period": "2026-12",
    "rungs": [],
    "sells": [
     {
@@ -1505,7 +1505,7 @@
      "source": "sell half"
     }
    ],
-   "start": "2026-11-01",
+   "start": "2026-12-01",
    "tier": "T5"
   },
   "TSM": {
@@ -1755,7 +1755,7 @@
    "tier": "T3.5"
   },
   "VITL": {
-   "period": "2026-11",
+   "period": "2026-12",
    "rungs": [],
    "sells": [
     {
@@ -1771,7 +1771,7 @@
      "source": "sell half"
     }
    ],
-   "start": "2026-11-01",
+   "start": "2026-12-01",
    "tier": "T9"
   },
   "XLV": {
