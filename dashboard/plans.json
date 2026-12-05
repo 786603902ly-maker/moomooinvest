@@ -896,19 +896,19 @@
     },
     {
      "amount": 900.0,
-     "fired": false,
-     "hit": "",
-     "id": "rung-drop-1",
-     "level": 457.561,
+     "fired": true,
+     "hit": "2026-12-04",
+     "id": "low-2",
+     "level": 450.0,
      "mult": 1.5,
-     "source": "7% drop"
+     "source": "20-day low"
     },
     {
      "amount": 1200.0,
      "fired": false,
      "hit": "",
-     "id": "rung-drop-2",
-     "level": 425.5318,
+     "id": "low-3",
+     "level": 418.5,
      "mult": 2.0,
      "source": "7% drop"
     },
@@ -917,7 +917,7 @@
      "fired": false,
      "hit": "",
      "id": "below-ladder-drop-0",
-     "level": 395.7446,
+     "level": 389.205,
      "mult": 2.0,
      "source": "7% drop #1"
     },
@@ -926,7 +926,7 @@
      "fired": false,
      "hit": "",
      "id": "below-ladder-drop-1",
-     "level": 368.0425,
+     "level": 361.9606,
      "mult": 2.0,
      "source": "7% drop #2"
     },
@@ -935,7 +935,7 @@
      "fired": false,
      "hit": "",
      "id": "below-ladder-drop-2",
-     "level": 342.2795,
+     "level": 336.6234,
      "mult": 2.0,
      "source": "7% drop #3"
     },
@@ -944,7 +944,7 @@
      "fired": false,
      "hit": "",
      "id": "below-ladder-drop-3",
-     "level": 318.3199,
+     "level": 313.0598,
      "mult": 2.0,
      "source": "7% drop #4"
     },
@@ -953,7 +953,7 @@
      "fired": false,
      "hit": "",
      "id": "below-ladder-drop-4",
-     "level": 296.0375,
+     "level": 291.1456,
      "mult": 2.0,
      "source": "7% drop #5"
     },
@@ -962,7 +962,7 @@
      "fired": false,
      "hit": "",
      "id": "below-ladder-drop-5",
-     "level": 275.3149,
+     "level": 270.7654,
      "mult": 2.0,
      "source": "7% drop #6"
     },
@@ -971,7 +971,7 @@
      "fired": false,
      "hit": "",
      "id": "below-ladder-drop-6",
-     "level": 256.0429,
+     "level": 251.8118,
      "mult": 2.0,
      "source": "7% drop #7"
     },
@@ -980,7 +980,7 @@
      "fired": false,
      "hit": "",
      "id": "below-ladder-drop-7",
-     "level": 238.1199,
+     "level": 234.185,
      "mult": 2.0,
      "source": "7% drop #8"
     }
