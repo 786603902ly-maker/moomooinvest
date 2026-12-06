@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T02:57:26.151056Z",
+  "generated_at": "2026-12-06T02:28:47.464231Z",
   "stocks": {
     "AMD": {
       "base_ladder": [
@@ -1735,16 +1735,7 @@
       "name": "Microsoft",
       "new_triggers_custom_today": [],
       "new_triggers_sell_today": [],
-      "new_triggers_today": [
-        {
-          "amount": 900.0,
-          "first_hit_date": "2026-12-04",
-          "id": "low-2",
-          "level": 450.0,
-          "multiplier": 1.5,
-          "source": "20-day low"
-        }
-      ],
+      "new_triggers_today": [],
       "next_rung": {
         "id": "low-3",
         "level": 418.5,
