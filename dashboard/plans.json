@@ -6,8 +6,8 @@
    "rungs": [
     {
      "amount": 600.0,
-     "fired": false,
-     "hit": "",
+     "fired": true,
+     "hit": "2026-12-10",
      "id": "low-1",
      "level": 416.532,
      "mult": 1.0,
@@ -120,8 +120,8 @@
    "rungs": [
     {
      "amount": 600.0,
-     "fired": false,
-     "hit": "",
+     "fired": true,
+     "hit": "2026-12-10",
      "id": "low-1",
      "level": 251.7629,
      "mult": 1.0,
@@ -518,8 +518,8 @@
    "rungs": [
     {
      "amount": 600.0,
-     "fired": false,
-     "hit": "",
+     "fired": true,
+     "hit": "2026-12-10",
      "id": "trend-start",
      "level": 271.3554,
      "mult": 1.0,
