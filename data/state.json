@@ -51,6 +51,10 @@
           "source": "7% drop"
         }
       ],
+      "intraday_low": 491.24,
+      "intraday_low_date": "2026-12-18",
+      "intraday_price": 512.47998046875,
+      "intraday_price_at": "2026-12-18T18:23:47+00:00",
       "is_etf": false,
       "ladder": [
         {
@@ -213,6 +217,10 @@
           "source": "7% drop"
         }
       ],
+      "intraday_low": 258.89,
+      "intraday_low_date": "2026-12-18",
+      "intraday_price": 266.1300048828125,
+      "intraday_price_at": "2026-12-18T18:23:47+00:00",
       "is_etf": false,
       "ladder": [
         {
@@ -371,6 +379,10 @@
           "source": "7% drop"
         }
       ],
+      "intraday_low": 1383.57,
+      "intraday_low_date": "2026-12-18",
+      "intraday_price": 1424.4200439453125,
+      "intraday_price_at": "2026-12-18T18:23:48+00:00",
       "is_etf": false,
       "ladder": [
         {
@@ -493,6 +505,10 @@
       "fired_sell": [],
       "fired_this_period": [],
       "full_ladder_today": [],
+      "intraday_low": 25.21,
+      "intraday_low_date": "2026-12-18",
+      "intraday_price": 26.440000534057617,
+      "intraday_price_at": "2026-12-18T18:23:47+00:00",
       "is_etf": false,
       "ladder": [],
       "ladder_config": {
@@ -596,6 +612,10 @@
           "source": "5% drop"
         }
       ],
+      "intraday_low": 381.96,
+      "intraday_low_date": "2026-12-18",
+      "intraday_price": 390.0,
+      "intraday_price_at": "2026-12-18T18:23:46+00:00",
       "is_etf": false,
       "ladder": [
         {
@@ -724,6 +744,10 @@
       ],
       "fired_this_period": [],
       "full_ladder_today": [],
+      "intraday_low": 567.45,
+      "intraday_low_date": "2026-12-18",
+      "intraday_price": 574.1099853515625,
+      "intraday_price_at": "2026-12-18T18:23:49+00:00",
       "is_etf": false,
       "ladder": [],
       "ladder_config": {
@@ -788,6 +812,10 @@
       "fired_sell": [],
       "fired_this_period": [],
       "full_ladder_today": [],
+      "intraday_low": 172.71,
+      "intraday_low_date": "2026-12-18",
+      "intraday_price": 180.57000732421875,
+      "intraday_price_at": "2026-12-18T18:23:43+00:00",
       "is_etf": false,
       "ladder": [],
       "ladder_config": {
@@ -851,6 +879,10 @@
       "fired_sell": [],
       "fired_this_period": [],
       "full_ladder_today": [],
+      "intraday_low": 30.36,
+      "intraday_low_date": "2026-12-18",
+      "intraday_price": 30.69499969482422,
+      "intraday_price_at": "2026-12-18T18:23:49+00:00",
       "is_etf": true,
       "ladder": [],
       "ladder_config": {
@@ -951,6 +983,10 @@
           "source": "7% drop"
         }
       ],
+      "intraday_low": 271.6,
+      "intraday_low_date": "2026-12-18",
+      "intraday_price": 278.2300109863281,
+      "intraday_price_at": "2026-12-18T18:23:47+00:00",
       "is_etf": false,
       "ladder": [
         {
@@ -1074,6 +1110,10 @@
       "fired_sell": [],
       "fired_this_period": [],
       "full_ladder_today": [],
+      "intraday_low": 2.68,
+      "intraday_low_date": "2026-12-18",
+      "intraday_price": 2.7149999141693115,
+      "intraday_price_at": "2026-12-18T18:23:44+00:00",
       "is_etf": false,
       "ladder": [],
       "ladder_config": {
@@ -1138,6 +1178,10 @@
       "fired_sell": [],
       "fired_this_period": [],
       "full_ladder_today": [],
+      "intraday_low": 12.72,
+      "intraday_low_date": "2026-12-18",
+      "intraday_price": 13.22920036315918,
+      "intraday_price_at": "2026-12-18T18:23:51+00:00",
       "is_etf": false,
       "ladder": [],
       "ladder_config": {
@@ -1247,6 +1291,10 @@
           "source": "7% drop"
         }
       ],
+      "intraday_low": 101.72,
+      "intraday_low_date": "2026-12-18",
+      "intraday_price": 103.875,
+      "intraday_price_at": "2026-12-18T18:23:46+00:00",
       "is_etf": true,
       "ladder": [
         {
@@ -1355,6 +1403,10 @@
       "fired_sell": [],
       "fired_this_period": [],
       "full_ladder_today": [],
+      "intraday_low": 189.27,
+      "intraday_low_date": "2026-12-18",
+      "intraday_price": 196.10000610351562,
+      "intraday_price_at": "2026-12-18T18:23:43+00:00",
       "is_etf": false,
       "ladder": [],
       "ladder_config": {
@@ -1450,6 +1502,10 @@
           "source": "7% drop"
         }
       ],
+      "intraday_low": 706.701,
+      "intraday_low_date": "2026-12-18",
+      "intraday_price": 713.8900146484375,
+      "intraday_price_at": "2026-12-18T18:23:45+00:00",
       "is_etf": false,
       "ladder": [
         {
@@ -1569,6 +1625,10 @@
       "fired_sell": [],
       "fired_this_period": [],
       "full_ladder_today": [],
+      "intraday_low": 169.47,
+      "intraday_low_date": "2026-12-18",
+      "intraday_price": 174.7949981689453,
+      "intraday_price_at": "2026-12-18T18:23:49+00:00",
       "is_etf": false,
       "ladder": [],
       "ladder_config": {
@@ -1664,6 +1724,10 @@
           "source": "7% drop"
         }
       ],
+      "intraday_low": 441.78,
+      "intraday_low_date": "2026-12-18",
+      "intraday_price": 448.2300109863281,
+      "intraday_price_at": "2026-12-18T18:23:46+00:00",
       "is_etf": false,
       "ladder": [
         {
@@ -1787,6 +1851,10 @@
       "fired_sell": [],
       "fired_this_period": [],
       "full_ladder_today": [],
+      "intraday_low": 55.382,
+      "intraday_low_date": "2026-12-18",
+      "intraday_price": 58.22999954223633,
+      "intraday_price_at": "2026-12-18T18:23:50+00:00",
       "is_etf": false,
       "ladder": [],
       "ladder_config": {
@@ -1843,6 +1911,10 @@
       "fired_sell": [],
       "fired_this_period": [],
       "full_ladder_today": [],
+      "intraday_low": 764.38,
+      "intraday_low_date": "2026-12-18",
+      "intraday_price": 806.47998046875,
+      "intraday_price_at": "2026-12-18T18:23:48+00:00",
       "is_etf": false,
       "ladder": [],
       "ladder_config": {
@@ -1938,6 +2010,10 @@
           "source": "7% drop"
         }
       ],
+      "intraday_low": 100.16,
+      "intraday_low_date": "2026-12-18",
+      "intraday_price": 105.87999725341797,
+      "intraday_price_at": "2026-12-18T18:23:46+00:00",
       "is_etf": false,
       "ladder": [
         {
@@ -2069,6 +2145,10 @@
       ],
       "fired_this_period": [],
       "full_ladder_today": [],
+      "intraday_low": 12.515,
+      "intraday_low_date": "2026-12-18",
+      "intraday_price": 12.750100135803223,
+      "intraday_price_at": "2026-12-18T18:23:48+00:00",
       "is_etf": false,
       "ladder": [],
       "ladder_config": {
@@ -2172,6 +2252,10 @@
           "source": "7% drop"
         }
       ],
+      "intraday_low": 134.57,
+      "intraday_low_date": "2026-12-18",
+      "intraday_price": 139.19500732421875,
+      "intraday_price_at": "2026-12-18T18:23:45+00:00",
       "is_etf": false,
       "ladder": [
         {
@@ -2295,6 +2379,10 @@
       "fired_sell": [],
       "fired_this_period": [],
       "full_ladder_today": [],
+      "intraday_low": 24.995,
+      "intraday_low_date": "2026-12-18",
+      "intraday_price": 25.059999465942383,
+      "intraday_price_at": "2026-12-18T18:23:36+00:00",
       "is_etf": false,
       "ladder": [],
       "ladder_config": {
@@ -2398,6 +2486,10 @@
           "source": "7% drop"
         }
       ],
+      "intraday_low": 194.15,
+      "intraday_low_date": "2026-12-18",
+      "intraday_price": 203.50999450683594,
+      "intraday_price_at": "2026-12-18T18:23:38+00:00",
       "is_etf": false,
       "ladder": [
         {
@@ -2517,6 +2609,10 @@
       "fired_sell": [],
       "fired_this_period": [],
       "full_ladder_today": [],
+      "intraday_low": 54.21,
+      "intraday_low_date": "2026-12-18",
+      "intraday_price": 55.189998626708984,
+      "intraday_price_at": "2026-12-18T18:23:48+00:00",
       "is_etf": false,
       "ladder": [],
       "ladder_config": {
@@ -2620,6 +2716,10 @@
           "source": "7% drop"
         }
       ],
+      "intraday_low": 55.19,
+      "intraday_low_date": "2026-12-18",
+      "intraday_price": 58.29999923706055,
+      "intraday_price_at": "2026-12-18T18:23:45+00:00",
       "is_etf": false,
       "ladder": [
         {
@@ -2743,6 +2843,10 @@
       "fired_sell": [],
       "fired_this_period": [],
       "full_ladder_today": [],
+      "intraday_low": 12.36,
+      "intraday_low_date": "2026-12-18",
+      "intraday_price": 13.041399955749512,
+      "intraday_price_at": "2026-12-18T18:23:48+00:00",
       "is_etf": false,
       "ladder": [],
       "ladder_config": {
@@ -2807,6 +2911,10 @@
       "fired_sell": [],
       "fired_this_period": [],
       "full_ladder_today": [],
+      "intraday_low": 374.591,
+      "intraday_low_date": "2026-12-18",
+      "intraday_price": 389.3800048828125,
+      "intraday_price_at": "2026-12-18T18:23:49+00:00",
       "is_etf": false,
       "ladder": [],
       "ladder_config": {
@@ -2902,6 +3010,10 @@
           "source": "7% drop"
         }
       ],
+      "intraday_low": 348.317,
+      "intraday_low_date": "2026-12-18",
+      "intraday_price": 356.5492858886719,
+      "intraday_price_at": "2026-12-18T18:23:44+00:00",
       "is_etf": false,
       "ladder": [
         {
@@ -3073,6 +3185,10 @@
           "source": "5% drop"
         }
       ],
+      "intraday_low": 424.62,
+      "intraday_low_date": "2026-12-18",
+      "intraday_price": 429.19500732421875,
+      "intraday_price_at": "2026-12-18T18:23:42+00:00",
       "is_etf": false,
       "ladder": [
         {
@@ -3191,6 +3307,10 @@
       "fired_sell": [],
       "fired_this_period": [],
       "full_ladder_today": [],
+      "intraday_low": 8.95,
+      "intraday_low_date": "2026-12-18",
+      "intraday_price": 9.614999771118164,
+      "intraday_price_at": "2026-12-18T18:23:39+00:00",
       "is_etf": false,
       "ladder": [],
       "ladder_config": {
@@ -3300,6 +3420,10 @@
           "source": "5% drop"
         }
       ],
+      "intraday_low": 175.955,
+      "intraday_low_date": "2026-12-18",
+      "intraday_price": 178.281005859375,
+      "intraday_price_at": "2026-12-18T18:23:51+00:00",
       "is_etf": true,
       "ladder": [
         {
