@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T00:44:05.306555Z",
+  "generated_at": "2026-12-19T23:56:12.520280Z",
   "stocks": {
     "AMD": {
       "base_ladder": [
@@ -2460,16 +2460,7 @@
       },
       "name": "Palantir",
       "new_triggers_custom_today": [],
-      "new_triggers_sell_today": [
-        {
-          "first_hit_date": "2026-12-18",
-          "id": "sell-198.9-sell-1/5-(30%-above-fair-value-153)",
-          "is_sell": true,
-          "level": 198.9,
-          "note": null,
-          "source": "sell 1/5 (30% above fair value 153)"
-        }
-      ],
+      "new_triggers_sell_today": [],
       "new_triggers_today": [],
       "next_rung": {
         "id": "low-1",
