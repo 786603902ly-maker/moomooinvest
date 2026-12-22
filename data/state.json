@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T00:31:59.752547Z",
+  "generated_at": "2026-12-22T02:45:49.243519Z",
   "stocks": {
     "AMD": {
       "base_ladder": [
@@ -96,11 +96,11 @@
         "rung1_cap": 418.2109
       },
       "mas": {
-        "100": 510.2495004272461,
-        "150": 510.0588669840495,
-        "200": 452.34730041503906,
-        "250": 405.48908032226564,
-        "60": 515.9464991251627
+        "100": 510.44500030517577,
+        "150": 510.61853373209635,
+        "200": 453.9098504638672,
+        "250": 406.6490403442383,
+        "60": 513.8516657511393
       },
       "name": "Advanced Micro Devices",
       "new_triggers_custom_today": [],
@@ -117,8 +117,8 @@
         "start_date": "2026-12-14",
         "type": "biweekly"
       },
-      "price": 512.8400268554688,
-      "price_date": "2026-12-18",
+      "price": 504.94000244140625,
+      "price_date": "2026-12-21",
       "sell_rungs_today": [
         {
           "id": "sell-689.0-sell-1/5-(30%-above-fair-value-530)",
@@ -154,14 +154,14 @@
         "below_short_ma": true,
         "downtrend": false,
         "long_ma": 200,
-        "price": 512.84,
+        "price": 504.94,
         "short_ma": 60,
         "short_ma_falling": true,
-        "short_ma_slope_pct": -3.74,
+        "short_ma_slope_pct": -3.87,
         "slope_lookback": 10
       },
-      "vs_fair_value_pct": 3.35,
-      "vs_target_pct": 29.02
+      "vs_fair_value_pct": 4.96,
+      "vs_target_pct": 31.04
     },
     "AMZN": {
       "base_ladder": [
@@ -258,11 +258,11 @@
         "rung1_cap": 251.7629
       },
       "mas": {
-        "100": 257.57479934692384,
-        "150": 254.04033294677734,
-        "200": 249.70724975585938,
-        "250": 244.903759765625,
-        "60": 255.7114990234375
+        "100": 257.9159992980957,
+        "150": 254.07206634521484,
+        "200": 249.98929969787596,
+        "250": 245.06851977539063,
+        "60": 256.04399897257485
       },
       "name": "Amazon",
       "new_triggers_custom_today": [],
@@ -279,8 +279,8 @@
         "start_date": "2026-12-14",
         "type": "biweekly"
       },
-      "price": 264.3800048828125,
-      "price_date": "2026-12-18",
+      "price": 269.6199951171875,
+      "price_date": "2026-12-21",
       "sell_rungs_today": [
         {
           "id": "sell-390.0-sell-1/5-(30%-above-fair-value-300)",
@@ -312,14 +312,14 @@
         "below_short_ma": false,
         "downtrend": false,
         "long_ma": 200,
-        "price": 264.38,
+        "price": 269.62,
         "short_ma": 60,
         "short_ma_falling": false,
-        "short_ma_slope_pct": 0.2,
+        "short_ma_slope_pct": 0.34,
         "slope_lookback": 10
       },
-      "vs_fair_value_pct": 13.47,
-      "vs_target_pct": 26.43
+      "vs_fair_value_pct": 11.27,
+      "vs_target_pct": 23.97
     },
     "ASML": {
       "base_ladder": [
@@ -415,11 +415,11 @@
         "rung1_cap": 1284.4203
       },
       "mas": {
-        "100": 1601.6476977539062,
-        "150": 1649.1479972330728,
-        "200": 1591.1908489990235,
-        "250": 1540.0170786132812,
-        "60": 1524.483994547526
+        "100": 1599.2188989257813,
+        "150": 1648.7224641927082,
+        "200": 1591.7696490478515,
+        "250": 1541.4233989257812,
+        "60": 1518.8943298339843
       },
       "name": "ASML Holding",
       "new_triggers_custom_today": [],
@@ -436,8 +436,8 @@
         "start_date": "2026-12-14",
         "type": "biweekly"
       },
-      "price": 1434.4300537109375,
-      "price_date": "2026-12-18",
+      "price": 1408.56005859375,
+      "price_date": "2026-12-21",
       "sell_rungs_today": [
         {
           "id": "sell-2665.0-sell-1/5-(30%-above-fair-value-2050)",
@@ -473,14 +473,14 @@
         "below_short_ma": true,
         "downtrend": true,
         "long_ma": 200,
-        "price": 1434.4301,
+        "price": 1408.5601,
         "short_ma": 60,
         "short_ma_falling": true,
-        "short_ma_slope_pct": -3.65,
+        "short_ma_slope_pct": -3.63,
         "slope_lookback": 10
       },
-      "vs_fair_value_pct": 42.91,
-      "vs_target_pct": 72.25
+      "vs_fair_value_pct": 45.54,
+      "vs_target_pct": 75.41
     },
     "ASTS": {
       "buy_enabled": false,
@@ -512,11 +512,11 @@
       },
       "low_zone": null,
       "mas": {
-        "100": 48.15299993515015,
-        "150": 59.67059996287028,
-        "200": 65.68022492408753,
-        "250": 71.40417993927002,
-        "60": 37.68583339055379
+        "100": 47.896899967193605,
+        "150": 59.31059996287028,
+        "200": 65.39699994087219,
+        "250": 71.1895799331665,
+        "60": 37.20283339818319
       },
       "name": "AST SpaceMobile",
       "new_triggers_custom_today": [],
@@ -528,8 +528,8 @@
         "start_date": "2026-12-01",
         "type": "monthly"
       },
-      "price": 28.1200008392334,
-      "price_date": "2026-12-18",
+      "price": 32.83000183105469,
+      "price_date": "2026-12-21",
       "sell_rungs_today": [
         {
           "id": "sell-160.0-sell-all",
@@ -543,26 +543,26 @@
       "ticker": "ASTS",
       "tier": "T5",
       "trend_guard": null,
-      "vs_fair_value_pct": 171.3,
-      "vs_target_pct": 218.88
+      "vs_fair_value_pct": 132.38,
+      "vs_target_pct": 173.13
     },
     "AVGO": {
       "base_ladder": [
         {
           "id": "rung-drop-0",
-          "level": 332.8526,
+          "level": 331.8648,
           "multiplier": 1.0,
           "source": "5% drop"
         },
         {
           "id": "rung-drop-1",
-          "level": 316.21,
+          "level": 315.2716,
           "multiplier": 1.5,
           "source": "5% drop"
         },
         {
           "id": "rung-drop-2",
-          "level": 300.3995,
+          "level": 299.508,
           "multiplier": 2.0,
           "source": "5% drop"
         }
@@ -641,11 +641,11 @@
         "rung1_cap": 309.8858
       },
       "mas": {
-        "100": 353.58479858398437,
-        "150": 367.85673278808594,
-        "200": 368.24324981689455,
-        "250": 361.50239990234377,
-        "60": 338.68616536458336
+        "100": 353.7042987060547,
+        "150": 367.7172662353516,
+        "200": 368.5897998046875,
+        "250": 361.73575988769534,
+        "60": 339.4691655476888
       },
       "name": "Broadcom",
       "new_triggers_custom_today": [],
@@ -658,12 +658,12 @@
         "source": "near 20-day low (+3%)"
       },
       "period": {
-        "key": "2026-W51",
-        "start_date": "2026-12-14",
+        "key": "2026-W52",
+        "start_date": "2026-12-21",
         "type": "weekly"
       },
-      "price": 391.04998779296875,
-      "price_date": "2026-12-18",
+      "price": 399.7900085449219,
+      "price_date": "2026-12-21",
       "sell_rungs_today": [
         {
           "id": "sell-845.0-sell-1/5-(30%-above-fair-value-650)",
@@ -679,14 +679,14 @@
       "trend_guard": {
         "active": false,
         "signals": {
-          "below_long_ma": true,
+          "below_long_ma": false,
           "below_short_ma": false,
           "downtrend": false,
           "long_ma": 200,
-          "price": 352.21,
+          "price": 399.79,
           "short_ma": 60,
-          "short_ma_falling": true,
-          "short_ma_slope_pct": -1.14,
+          "short_ma_falling": false,
+          "short_ma_slope_pct": 0.13,
           "slope_lookback": 10
         }
       },
@@ -695,14 +695,14 @@
         "below_short_ma": false,
         "downtrend": false,
         "long_ma": 200,
-        "price": 391.05,
+        "price": 399.79,
         "short_ma": 60,
         "short_ma_falling": false,
-        "short_ma_slope_pct": -0.35,
+        "short_ma_slope_pct": 0.13,
         "slope_lookback": 10
       },
-      "vs_fair_value_pct": 66.22,
-      "vs_target_pct": 35.72
+      "vs_fair_value_pct": 62.59,
+      "vs_target_pct": 32.75
     },
     "BRK-B": {
       "buy_enabled": false,
@@ -743,11 +743,11 @@
       },
       "low_zone": null,
       "mas": {
-        "100": 534.5411990356446,
-        "150": 519.80406636556,
-        "200": 509.6419496154785,
-        "250": 506.5997995605469,
-        "60": 551.8461664835612
+        "100": 535.2217990112305,
+        "150": 520.399799601237,
+        "200": 510.03574951171873,
+        "250": 506.91095947265626,
+        "60": 553.0504994710286
       },
       "name": "Berkshire Hathaway B",
       "new_triggers_custom_today": [],
@@ -759,8 +759,8 @@
         "start_date": "2026-12-01",
         "type": "monthly"
       },
-      "price": 576.1699829101562,
-      "price_date": "2026-12-18",
+      "price": 577.739990234375,
+      "price_date": "2026-12-21",
       "sell_rungs_today": [
         {
           "id": "sell-540.0-sell-half",
@@ -774,8 +774,8 @@
       "ticker": "BRK-B",
       "tier": "T9",
       "trend_guard": null,
-      "vs_fair_value_pct": -11.48,
-      "vs_target_pct": -0.72
+      "vs_fair_value_pct": -11.72,
+      "vs_target_pct": -0.99
     },
     "DUOL": {
       "buy_enabled": false,
@@ -807,11 +807,11 @@
       },
       "low_zone": null,
       "mas": {
-        "100": 148.01110015869142,
-        "150": 139.2537999979655,
-        "200": 129.72424991607667,
-        "250": 131.8009599609375,
-        "60": 151.12916615804036
+        "100": 148.44920013427733,
+        "150": 139.6816000366211,
+        "200": 130.10169994354249,
+        "250": 131.7691199951172,
+        "60": 151.69416631062825
       },
       "name": "Duolingo",
       "new_triggers_custom_today": [],
@@ -823,8 +823,8 @@
         "start_date": "2026-12-01",
         "type": "monthly"
       },
-      "price": 176.67999267578125,
-      "price_date": "2026-12-18",
+      "price": 177.41000366210938,
+      "price_date": "2026-12-21",
       "sell_rungs_today": [
         {
           "id": "sell-180.0-sell-all",
@@ -838,8 +838,8 @@
       "ticker": "DUOL",
       "tier": "T9",
       "trend_guard": null,
-      "vs_fair_value_pct": -13.0,
-      "vs_target_pct": -22.18
+      "vs_fair_value_pct": -13.36,
+      "vs_target_pct": -22.5
     },
     "FXI": {
       "buy_enabled": false,
@@ -870,11 +870,11 @@
       },
       "low_zone": null,
       "mas": {
-        "100": 33.77339981079101,
-        "150": 33.94439993540446,
-        "200": 34.566800031661984,
-        "250": 35.42912003326416,
-        "60": 32.756666310628255
+        "100": 33.717099800109864,
+        "150": 33.90926659901937,
+        "200": 34.542150030136106,
+        "250": 35.39816002655029,
+        "60": 32.70549964904785
       },
       "name": "iShares China Large-Cap ETF",
       "new_triggers_custom_today": [],
@@ -886,8 +886,8 @@
         "start_date": "2026-12-01",
         "type": "monthly"
       },
-      "price": 30.600000381469727,
-      "price_date": "2026-12-18",
+      "price": 30.889999389648438,
+      "price_date": "2026-12-21",
       "sell_rungs_today": [
         {
           "id": "sell-41.0-sell-all",
@@ -996,11 +996,11 @@
         "rung1_cap": 266.6876
       },
       "mas": {
-        "100": 318.77449981689455,
-        "150": 332.00206604003904,
-        "200": 331.6974493408203,
-        "250": 329.449279296875,
-        "60": 302.2719991048177
+        "100": 318.2963998413086,
+        "150": 331.2871327718099,
+        "200": 331.6352993774414,
+        "250": 329.3474393310547,
+        "60": 301.3518325805664
       },
       "name": "Alphabet",
       "new_triggers_custom_today": [],
@@ -1017,8 +1017,8 @@
         "start_date": "2026-12-14",
         "type": "biweekly"
       },
-      "price": 278.6099853515625,
-      "price_date": "2026-12-18",
+      "price": 285.8699951171875,
+      "price_date": "2026-12-21",
       "sell_rungs_today": [
         {
           "id": "sell-562.9-sell-1/5-(30%-above-fair-value-433)",
@@ -1054,14 +1054,14 @@
         "below_short_ma": true,
         "downtrend": true,
         "long_ma": 200,
-        "price": 278.61,
+        "price": 285.87,
         "short_ma": 60,
         "short_ma_falling": true,
-        "short_ma_slope_pct": -3.76,
+        "short_ma_slope_pct": -3.79,
         "slope_lookback": 10
       },
-      "vs_fair_value_pct": 55.41,
-      "vs_target_pct": 56.04
+      "vs_fair_value_pct": 51.47,
+      "vs_target_pct": 52.08
     },
     "GRAB": {
       "buy_enabled": false,
@@ -1093,11 +1093,11 @@
       },
       "low_zone": null,
       "mas": {
-        "100": 3.138399991989136,
-        "150": 3.2796666558583576,
-        "200": 3.4014499938488005,
-        "250": 3.629439995765686,
-        "60": 2.968749984105428
+        "100": 3.131299991607666,
+        "150": 3.273999989827474,
+        "200": 3.3949999940395355,
+        "250": 3.6194799966812132,
+        "60": 2.9614166498184202
       },
       "name": "Grab Holdings",
       "new_triggers_custom_today": [],
@@ -1109,8 +1109,8 @@
         "start_date": "2026-12-01",
         "type": "monthly"
       },
-      "price": 2.7200000286102295,
-      "price_date": "2026-12-18",
+      "price": 2.690000057220459,
+      "price_date": "2026-12-21",
       "sell_rungs_today": [
         {
           "id": "sell-4.6-sell-half",
@@ -1124,8 +1124,8 @@
       "ticker": "GRAB",
       "tier": "T5",
       "trend_guard": null,
-      "vs_fair_value_pct": 105.88,
-      "vs_target_pct": 114.34
+      "vs_fair_value_pct": 108.18,
+      "vs_target_pct": 116.73
     },
     "HIMS": {
       "buy_enabled": false,
@@ -1157,11 +1157,11 @@
       },
       "low_zone": null,
       "mas": {
-        "100": 25.12329990386963,
-        "150": 26.92259994506836,
-        "200": 26.2327499294281,
-        "250": 26.105959938049317,
-        "60": 22.255666510264078
+        "100": 24.987899894714356,
+        "150": 26.863999938964845,
+        "200": 26.22154993057251,
+        "250": 26.019759941101075,
+        "60": 21.99033317565918
       },
       "name": "Hims & Hers Health",
       "new_triggers_custom_today": [],
@@ -1173,8 +1173,8 @@
         "start_date": "2026-12-01",
         "type": "monthly"
       },
-      "price": 13.3100004196167,
-      "price_date": "2026-12-18",
+      "price": 13.5,
+      "price_date": "2026-12-21",
       "sell_rungs_today": [
         {
           "id": "sell-39.0-sell-a-covered-call",
@@ -1195,8 +1195,8 @@
       "ticker": "HIMS",
       "tier": "T9",
       "trend_guard": null,
-      "vs_fair_value_pct": 72.8,
-      "vs_target_pct": 173.48
+      "vs_fair_value_pct": 70.37,
+      "vs_target_pct": 169.63
     },
     "IGV": {
       "base_ladder": [
@@ -1292,11 +1292,11 @@
         "rung1_cap": 94.4098
       },
       "mas": {
-        "100": 103.42379997253418,
-        "150": 99.8911333211263,
-        "200": 95.99264995574951,
-        "250": 95.41283987426758,
-        "60": 103.26683349609375
+        "100": 103.53680000305175,
+        "150": 99.96939997355143,
+        "200": 96.07584995269775,
+        "250": 95.39547988891601,
+        "60": 103.24350013732911
       },
       "name": "iShares Expanded Tech-Software ETF",
       "new_triggers_custom_today": [],
@@ -1313,8 +1313,8 @@
         "start_date": "2026-12-14",
         "type": "biweekly"
       },
-      "price": 104.43000030517578,
-      "price_date": "2026-12-18",
+      "price": 104.61000061035156,
+      "price_date": "2026-12-21",
       "sell_rungs_today": [],
       "ticker": "IGV",
       "tier": "T2",
@@ -1337,10 +1337,10 @@
         "below_short_ma": false,
         "downtrend": false,
         "long_ma": 200,
-        "price": 104.43,
+        "price": 104.61,
         "short_ma": 60,
         "short_ma_falling": true,
-        "short_ma_slope_pct": -1.03,
+        "short_ma_slope_pct": -1.01,
         "slope_lookback": 10
       }
     },
@@ -1374,11 +1374,11 @@
       },
       "low_zone": null,
       "mas": {
-        "100": 266.324599609375,
-        "150": 289.928065999349,
-        "200": 279.4129991912842,
-        "250": 267.22727935791016,
-        "60": 240.30649973551434
+        "100": 265.2586996459961,
+        "150": 289.3491994222005,
+        "200": 279.37199920654297,
+        "250": 267.29075939941407,
+        "60": 238.2384999593099
       },
       "name": "Lam Research",
       "new_triggers_custom_today": [],
@@ -1390,15 +1390,15 @@
         "start_date": "2026-12-01",
         "type": "monthly"
       },
-      "price": 197.17999267578125,
-      "price_date": "2026-12-18",
+      "price": 191.1300048828125,
+      "price_date": "2026-12-21",
       "sell_rungs_today": [],
       "target_price": 395.0,
       "ticker": "LRCX",
       "tier": "T5",
       "trend_guard": null,
-      "vs_fair_value_pct": 57.22,
-      "vs_target_pct": 100.32
+      "vs_fair_value_pct": 62.19,
+      "vs_target_pct": 106.67
     },
     "META": {
       "base_ladder": [
@@ -1495,11 +1495,11 @@
         "rung1_cap": 577.6652
       },
       "mas": {
-        "100": 642.9188989257813,
-        "150": 630.1278641764322,
-        "200": 628.0635977172851,
-        "250": 633.818517578125,
-        "60": 663.2208323160808
+        "100": 644.7534985351563,
+        "150": 630.8697306315104,
+        "200": 628.4517477416993,
+        "250": 634.0624775390625,
+        "60": 662.7346659342448
       },
       "name": "Meta Platforms",
       "new_triggers_custom_today": [],
@@ -1516,8 +1516,8 @@
         "start_date": "2026-12-14",
         "type": "biweekly"
       },
-      "price": 712.4600219726562,
-      "price_date": "2026-12-18",
+      "price": 722.489990234375,
+      "price_date": "2026-12-21",
       "sell_rungs_today": [
         {
           "id": "sell-1105.0-sell-1/5-(30%-above-fair-value-850)",
@@ -1549,14 +1549,14 @@
         "below_short_ma": false,
         "downtrend": false,
         "long_ma": 200,
-        "price": 712.46,
+        "price": 722.49,
         "short_ma": 60,
         "short_ma_falling": true,
-        "short_ma_slope_pct": -0.74,
+        "short_ma_slope_pct": -0.81,
         "slope_lookback": 10
       },
-      "vs_fair_value_pct": 19.3,
-      "vs_target_pct": 5.74
+      "vs_fair_value_pct": 17.65,
+      "vs_target_pct": 4.27
     },
     "MRVL": {
       "buy_enabled": false,
@@ -1588,11 +1588,11 @@
       },
       "low_zone": null,
       "mas": {
-        "100": 207.14979934692383,
-        "150": 217.7467997233073,
-        "200": 195.35804985046386,
-        "250": 172.5927999572754,
-        "60": 194.69333241780598
+        "100": 207.0657992553711,
+        "150": 217.7865997314453,
+        "200": 195.78469982147217,
+        "250": 172.9531999206543,
+        "60": 193.24266560872397
       },
       "name": "Marvell Technology",
       "new_triggers_custom_today": [],
@@ -1604,15 +1604,15 @@
         "start_date": "2026-12-01",
         "type": "monthly"
       },
-      "price": 175.1999969482422,
-      "price_date": "2026-12-18",
+      "price": 174.89999389648438,
+      "price_date": "2026-12-21",
       "sell_rungs_today": [],
       "target_price": 287.84,
       "ticker": "MRVL",
       "tier": "T5",
       "trend_guard": null,
-      "vs_fair_value_pct": 54.11,
-      "vs_target_pct": 64.29
+      "vs_fair_value_pct": 54.37,
+      "vs_target_pct": 64.57
     },
     "MSFT": {
       "base_ladder": [
@@ -1709,11 +1709,11 @@
         "rung1_cap": 434.9484
       },
       "mas": {
-        "100": 500.299599609375,
-        "150": 466.16899922688805,
-        "200": 449.39294921875,
-        "250": 447.36887939453123,
-        "60": 504.60033365885414
+        "100": 500.3761996459961,
+        "150": 466.40379923502604,
+        "200": 449.6419493103027,
+        "250": 447.26423937988284,
+        "60": 503.64350077311195
       },
       "name": "Microsoft",
       "new_triggers_custom_today": [],
@@ -1730,8 +1730,8 @@
         "start_date": "2026-12-14",
         "type": "biweekly"
       },
-      "price": 452.1499938964844,
-      "price_date": "2026-12-18",
+      "price": 458.760009765625,
+      "price_date": "2026-12-21",
       "sell_rungs_today": [
         {
           "id": "sell-780.0-sell-1/5-(30%-above-fair-value-600)",
@@ -1767,14 +1767,14 @@
         "below_short_ma": true,
         "downtrend": false,
         "long_ma": 200,
-        "price": 452.15,
+        "price": 458.76,
         "short_ma": 60,
         "short_ma_falling": true,
-        "short_ma_slope_pct": -1.75,
+        "short_ma_slope_pct": -1.82,
         "slope_lookback": 10
       },
-      "vs_fair_value_pct": 32.7,
-      "vs_target_pct": 25.21
+      "vs_fair_value_pct": 30.79,
+      "vs_target_pct": 23.41
     },
     "MSTR": {
       "buy_enabled": false,
@@ -1806,11 +1806,11 @@
       },
       "low_zone": null,
       "mas": {
-        "100": 117.826799659729,
-        "150": 117.04613293965657,
-        "200": 125.8195498085022,
-        "250": 130.11791984558104,
-        "60": 115.43616593678793
+        "100": 117.42919967651368,
+        "150": 116.3217995707194,
+        "200": 125.4417998123169,
+        "250": 129.69255981445312,
+        "60": 113.75899925231934
       },
       "name": "Strategy (MicroStrategy)",
       "new_triggers_custom_today": [],
@@ -1822,15 +1822,15 @@
         "start_date": "2026-12-01",
         "type": "monthly"
       },
-      "price": 59.150001525878906,
-      "price_date": "2026-12-18",
+      "price": 57.97999954223633,
+      "price_date": "2026-12-21",
       "sell_rungs_today": [],
       "target_price": 257.75,
       "ticker": "MSTR",
       "tier": "T9",
       "trend_guard": null,
-      "vs_fair_value_pct": 70.75,
-      "vs_target_pct": 335.76
+      "vs_fair_value_pct": 74.2,
+      "vs_target_pct": 344.55
     },
     "MU": {
       "buy_enabled": false,
@@ -1862,11 +1862,11 @@
       },
       "low_zone": null,
       "mas": {
-        "100": 882.4724011230469,
-        "150": 907.8139347330729,
-        "200": 802.4198516845703,
-        "250": 716.7039611816406,
-        "60": 837.739335123698
+        "100": 881.7258013916015,
+        "150": 908.6036682128906,
+        "200": 804.5683517456055,
+        "250": 718.7976011962891,
+        "60": 833.03466796875
       },
       "name": "Micron Technology",
       "new_triggers_custom_today": [],
@@ -1878,15 +1878,15 @@
         "start_date": "2026-12-01",
         "type": "monthly"
       },
-      "price": 806.3699951171875,
-      "price_date": "2026-12-18",
+      "price": 800.0,
+      "price_date": "2026-12-21",
       "sell_rungs_today": [],
       "target_price": 1568.39,
       "ticker": "MU",
       "tier": "T5",
       "trend_guard": null,
-      "vs_fair_value_pct": 5.41,
-      "vs_target_pct": 94.5
+      "vs_fair_value_pct": 6.25,
+      "vs_target_pct": 96.05
     },
     "NBIS": {
       "base_ladder": [
@@ -1982,11 +1982,11 @@
         "rung1_cap": 83.7493
       },
       "mas": {
-        "100": 176.97105033874513,
-        "150": 192.66956690470377,
-        "200": 179.65505039215088,
-        "250": 162.6882004394531,
-        "60": 147.76041730244955
+        "100": 176.08045043945313,
+        "150": 191.99963358561197,
+        "200": 179.7052503967285,
+        "250": 162.71276043701172,
+        "60": 145.461083984375
       },
       "name": "Nebius Group",
       "new_triggers_custom_today": [],
@@ -2003,8 +2003,8 @@
         "start_date": "2026-12-14",
         "type": "biweekly"
       },
-      "price": 106.16999816894531,
-      "price_date": "2026-12-18",
+      "price": 99.37000274658203,
+      "price_date": "2026-12-21",
       "sell_rungs_today": [
         {
           "id": "sell-195.0-sell-1/5-(30%-above-fair-value-150)",
@@ -2040,14 +2040,14 @@
         "below_short_ma": true,
         "downtrend": true,
         "long_ma": 200,
-        "price": 106.17,
+        "price": 99.37,
         "short_ma": 60,
         "short_ma_falling": true,
-        "short_ma_slope_pct": -12.8,
+        "short_ma_slope_pct": -13.04,
         "slope_lookback": 10
       },
-      "vs_fair_value_pct": 41.28,
-      "vs_target_pct": 183.2
+      "vs_fair_value_pct": 50.95,
+      "vs_target_pct": 202.58
     },
     "NU": {
       "buy_enabled": false,
@@ -2088,11 +2088,11 @@
       },
       "low_zone": null,
       "mas": {
-        "100": 13.613699979782105,
-        "150": 13.442466659545898,
-        "200": 13.658050003051757,
-        "250": 14.326920013427735,
-        "60": 13.06066664059957
+        "100": 13.597499980926514,
+        "150": 13.44633332570394,
+        "200": 13.649500002861023,
+        "250": 14.311920009613036,
+        "60": 13.048666636149088
       },
       "name": "Nu Holdings",
       "new_triggers_custom_today": [],
@@ -2104,8 +2104,8 @@
         "start_date": "2026-12-01",
         "type": "monthly"
       },
-      "price": 12.760000228881836,
-      "price_date": "2026-12-18",
+      "price": 12.869999885559082,
+      "price_date": "2026-12-21",
       "sell_rungs_today": [
         {
           "id": "sell-16.0-sell-all",
@@ -2119,26 +2119,26 @@
       "ticker": "NU",
       "tier": "T9",
       "trend_guard": null,
-      "vs_fair_value_pct": 30.09,
-      "vs_target_pct": 36.05
+      "vs_fair_value_pct": 28.98,
+      "vs_target_pct": 34.89
     },
     "NVDA": {
       "base_ladder": [
         {
           "id": "trend-start",
-          "level": 112.4835,
+          "level": 131.5392,
           "multiplier": 1.0,
-          "source": "downtrend: 7% below 120.95"
+          "source": "downtrend: 7% below 141.44"
         },
         {
           "id": "rung-drop-1",
-          "level": 104.6097,
+          "level": 122.3315,
           "multiplier": 1.5,
           "source": "7% drop"
         },
         {
           "id": "rung-drop-2",
-          "level": 97.287,
+          "level": 113.7683,
           "multiplier": 2.0,
           "source": "7% drop"
         }
@@ -2154,20 +2154,20 @@
       "fired_this_period": [],
       "full_ladder_today": [
         {
-          "id": "trend-start",
-          "level": 112.4835,
+          "id": "low-1",
+          "level": 122.7966,
           "multiplier": 1.0,
-          "source": "downtrend: 7% below 120.95"
+          "source": "near 20-day low (+3%)"
         },
         {
-          "id": "rung-drop-1",
-          "level": 104.6097,
+          "id": "low-2",
+          "level": 119.1127,
           "multiplier": 1.5,
-          "source": "7% drop"
+          "source": "20-day low"
         },
         {
-          "id": "rung-drop-2",
-          "level": 97.287,
+          "id": "low-3",
+          "level": 110.7748,
           "multiplier": 2.0,
           "source": "7% drop"
         }
@@ -2175,20 +2175,20 @@
       "is_etf": false,
       "ladder": [
         {
-          "id": "trend-start",
-          "level": 112.4835,
+          "id": "low-1",
+          "level": 122.7966,
           "multiplier": 1.0,
-          "source": "downtrend: 7% below 120.95"
+          "source": "near 20-day low (+3%)"
         },
         {
-          "id": "rung-drop-1",
-          "level": 104.6097,
+          "id": "low-2",
+          "level": 119.1127,
           "multiplier": 1.5,
-          "source": "7% drop"
+          "source": "20-day low"
         },
         {
-          "id": "rung-drop-2",
-          "level": 97.287,
+          "id": "low-3",
+          "level": 110.7748,
           "multiplier": 2.0,
           "source": "7% drop"
         }
@@ -2217,29 +2217,29 @@
         "rung1_cap": 122.7966
       },
       "mas": {
-        "100": 197.76550109863283,
-        "150": 200.88273386637368,
-        "200": 198.92985038757325,
-        "250": 196.36856036376952,
-        "60": 183.78900171915691
+        "100": 197.22950119018554,
+        "150": 200.34353383382162,
+        "200": 198.7479503631592,
+        "250": 196.19956036376954,
+        "60": 182.39516830444336
       },
       "name": "NVIDIA",
       "new_triggers_custom_today": [],
       "new_triggers_sell_today": [],
       "new_triggers_today": [],
       "next_rung": {
-        "id": "trend-start",
-        "level": 112.4835,
+        "id": "low-1",
+        "level": 122.7966,
         "multiplier": 1.0,
-        "source": "downtrend: 7% below 120.95"
+        "source": "near 20-day low (+3%)"
       },
       "period": {
-        "key": "2026-W51",
-        "start_date": "2026-12-14",
+        "key": "2026-W52",
+        "start_date": "2026-12-21",
         "type": "weekly"
       },
-      "price": 141.22000122070312,
-      "price_date": "2026-12-18",
+      "price": 141.44000244140625,
+      "price_date": "2026-12-21",
       "sell_rungs_today": [
         {
           "id": "sell-364.0-sell-1/5-(30%-above-fair-value-280)",
@@ -2254,19 +2254,19 @@
       "tier": "T1",
       "trend_guard": {
         "active": true,
-        "anchor": 120.95,
+        "anchor": 141.44,
         "anchor_source": "price at period start",
-        "ceiling": 112.4835,
+        "ceiling": 131.5392,
         "drop_step_pct": 7.0,
         "signals": {
           "below_long_ma": true,
           "below_short_ma": true,
           "downtrend": true,
           "long_ma": 200,
-          "price": 120.95,
+          "price": 141.44,
           "short_ma": 60,
           "short_ma_falling": true,
-          "short_ma_slope_pct": -7.07,
+          "short_ma_slope_pct": -7.66,
           "slope_lookback": 10
         }
       },
@@ -2275,14 +2275,14 @@
         "below_short_ma": true,
         "downtrend": true,
         "long_ma": 200,
-        "price": 141.22,
+        "price": 141.44,
         "short_ma": 60,
         "short_ma_falling": true,
-        "short_ma_slope_pct": -7.63,
+        "short_ma_slope_pct": -7.66,
         "slope_lookback": 10
       },
-      "vs_fair_value_pct": 98.27,
-      "vs_target_pct": 112.43
+      "vs_fair_value_pct": 97.96,
+      "vs_target_pct": 112.1
     },
     "OSCR": {
       "buy_enabled": false,
@@ -2314,11 +2314,11 @@
       },
       "low_zone": null,
       "mas": {
-        "100": 30.105200004577636,
-        "150": 29.303200022379556,
-        "200": 25.908850030899046,
-        "250": 23.661880016326904,
-        "60": 29.526333332061768
+        "100": 30.055800018310546,
+        "150": 29.309800033569335,
+        "200": 25.971100034713746,
+        "250": 23.70692002105713,
+        "60": 29.47116667429606
       },
       "name": "Oscar Health",
       "new_triggers_custom_today": [],
@@ -2330,8 +2330,8 @@
         "start_date": "2026-12-01",
         "type": "monthly"
       },
-      "price": 25.09000015258789,
-      "price_date": "2026-12-18",
+      "price": 26.290000915527344,
+      "price_date": "2026-12-21",
       "sell_rungs_today": [
         {
           "id": "sell-38.0-sell-all",
@@ -2345,8 +2345,8 @@
       "ticker": "OSCR",
       "tier": "T5",
       "trend_guard": null,
-      "vs_fair_value_pct": 7.21,
-      "vs_target_pct": 28.34
+      "vs_fair_value_pct": 2.32,
+      "vs_target_pct": 22.48
     },
     "PLTR": {
       "base_ladder": [
@@ -2452,11 +2452,11 @@
         "rung1_cap": 147.7947
       },
       "mas": {
-        "100": 177.9004992675781,
-        "150": 162.3402993265788,
-        "200": 157.856124458313,
-        "250": 157.91609963989256,
-        "60": 182.20316619873046
+        "100": 178.74829917907715,
+        "150": 162.819632619222,
+        "200": 158.10552440643312,
+        "250": 157.96833963012696,
+        "60": 182.49266611735027
       },
       "name": "Palantir",
       "new_triggers_custom_today": [],
@@ -2473,8 +2473,8 @@
         "start_date": "2026-12-14",
         "type": "biweekly"
       },
-      "price": 204.25999450683594,
-      "price_date": "2026-12-18",
+      "price": 207.0399932861328,
+      "price_date": "2026-12-21",
       "sell_rungs_today": [
         {
           "id": "sell-198.9-sell-1/5-(30%-above-fair-value-153)",
@@ -2506,14 +2506,14 @@
         "below_short_ma": false,
         "downtrend": false,
         "long_ma": 200,
-        "price": 204.26,
+        "price": 207.04,
         "short_ma": 60,
         "short_ma_falling": false,
-        "short_ma_slope_pct": 0.49,
+        "short_ma_slope_pct": 0.55,
         "slope_lookback": 10
       },
-      "vs_fair_value_pct": -25.1,
-      "vs_target_pct": -3.12
+      "vs_fair_value_pct": -26.1,
+      "vs_target_pct": -4.42
     },
     "PYPL": {
       "buy_enabled": false,
@@ -2545,11 +2545,11 @@
       },
       "low_zone": null,
       "mas": {
-        "100": 56.7015998840332,
-        "150": 53.30533325195312,
-        "200": 51.67034992218018,
-        "250": 51.53555999755859,
-        "60": 56.58808320363362
+        "100": 56.67929985046387,
+        "150": 53.37889991760254,
+        "200": 51.71259990692138,
+        "250": 51.51779998779297,
+        "60": 56.59441649119059
       },
       "name": "PayPal",
       "new_triggers_custom_today": [],
@@ -2561,8 +2561,8 @@
         "start_date": "2026-12-01",
         "type": "monthly"
       },
-      "price": 55.369998931884766,
-      "price_date": "2026-12-18",
+      "price": 55.41999816894531,
+      "price_date": "2026-12-21",
       "sell_rungs_today": [
         {
           "id": "sell-66.0-sell-half",
@@ -2576,8 +2576,8 @@
       "ticker": "PYPL",
       "tier": "T9",
       "trend_guard": null,
-      "vs_fair_value_pct": 44.48,
-      "vs_target_pct": 6.12
+      "vs_fair_value_pct": 44.35,
+      "vs_target_pct": 6.03
     },
     "RKLB": {
       "base_ladder": [
@@ -2674,11 +2674,11 @@
         "rung1_cap": 46.7826
       },
       "mas": {
-        "100": 63.11149990081787,
-        "150": 75.18679987589518,
-        "200": 76.20154996871948,
-        "250": 76.47748008728027,
-        "60": 58.43949979146321
+        "100": 63.07589988708496,
+        "150": 74.71986651102702,
+        "200": 76.15659996032714,
+        "250": 76.41176007080078,
+        "60": 58.225666491190594
       },
       "name": "Rocket Lab",
       "new_triggers_custom_today": [],
@@ -2695,8 +2695,8 @@
         "start_date": "2026-12-14",
         "type": "biweekly"
       },
-      "price": 59.93000030517578,
-      "price_date": "2026-12-18",
+      "price": 61.119998931884766,
+      "price_date": "2026-12-21",
       "sell_rungs_today": [
         {
           "id": "sell-100.36-sell-1/5-(30%-above-fair-value-77.2)",
@@ -2732,14 +2732,14 @@
         "below_short_ma": false,
         "downtrend": false,
         "long_ma": 200,
-        "price": 59.93,
+        "price": 61.12,
         "short_ma": 60,
         "short_ma_falling": true,
-        "short_ma_slope_pct": -2.89,
+        "short_ma_slope_pct": -3.02,
         "slope_lookback": 10
       },
-      "vs_fair_value_pct": 28.82,
-      "vs_target_pct": 96.13
+      "vs_fair_value_pct": 26.31,
+      "vs_target_pct": 92.31
     },
     "SOFI": {
       "buy_enabled": false,
@@ -2771,11 +2771,11 @@
       },
       "low_zone": null,
       "mas": {
-        "100": 15.954149913787841,
-        "150": 16.35409989674886,
-        "200": 16.52764995098114,
-        "250": 17.885399951934815,
-        "60": 14.72958329518636
+        "100": 15.920049924850463,
+        "150": 16.336433232625325,
+        "200": 16.498449954986572,
+        "250": 17.8282399520874,
+        "60": 14.670916636784872
       },
       "name": "SoFi Technologies",
       "new_triggers_custom_today": [],
@@ -2787,8 +2787,8 @@
         "start_date": "2026-12-01",
         "type": "monthly"
       },
-      "price": 13.130000114440918,
-      "price_date": "2026-12-18",
+      "price": 13.0600004196167,
+      "price_date": "2026-12-21",
       "sell_rungs_today": [
         {
           "id": "sell-25.0-sell-half",
@@ -2802,8 +2802,8 @@
       "ticker": "SOFI",
       "tier": "T5",
       "trend_guard": null,
-      "vs_fair_value_pct": 33.28,
-      "vs_target_pct": 54.07
+      "vs_fair_value_pct": 34.0,
+      "vs_target_pct": 54.9
     },
     "TSLA": {
       "buy_enabled": false,
@@ -2835,11 +2835,11 @@
       },
       "low_zone": null,
       "mas": {
-        "100": 367.43709838867187,
-        "150": 376.5051985677083,
-        "200": 379.0737991333008,
-        "250": 389.2289992675781,
-        "60": 379.24066569010415
+        "100": 368.2639984130859,
+        "150": 376.38219868977865,
+        "200": 379.04784912109375,
+        "250": 388.8402392578125,
+        "60": 379.5644994099935
       },
       "name": "Tesla",
       "new_triggers_custom_today": [],
@@ -2851,33 +2851,33 @@
         "start_date": "2026-12-01",
         "type": "monthly"
       },
-      "price": 393.3299865722656,
-      "price_date": "2026-12-18",
+      "price": 391.5400085449219,
+      "price_date": "2026-12-21",
       "sell_rungs_today": [],
       "target_price": 393.62,
       "ticker": "TSLA",
       "tier": "T5",
       "trend_guard": null,
-      "vs_fair_value_pct": 14.41,
-      "vs_target_pct": 0.07
+      "vs_fair_value_pct": 14.93,
+      "vs_target_pct": 0.53
     },
     "TSM": {
       "base_ladder": [
         {
           "id": "trend-start",
-          "level": 297.0792,
+          "level": 332.9772,
           "multiplier": 1.0,
-          "source": "downtrend: 7% below 319.44"
+          "source": "downtrend: 7% below 358.04"
         },
         {
           "id": "rung-drop-1",
-          "level": 276.2837,
+          "level": 309.6688,
           "multiplier": 1.5,
           "source": "7% drop"
         },
         {
           "id": "rung-drop-2",
-          "level": 256.9438,
+          "level": 287.992,
           "multiplier": 2.0,
           "source": "7% drop"
         }
@@ -2893,20 +2893,20 @@
       "fired_this_period": [],
       "full_ladder_today": [
         {
-          "id": "trend-start",
-          "level": 297.0792,
+          "id": "low-1",
+          "level": 326.9323,
           "multiplier": 1.0,
-          "source": "downtrend: 7% below 319.44"
+          "source": "near 20-day low (+3%)"
         },
         {
           "id": "rung-drop-1",
-          "level": 276.2837,
+          "level": 309.6688,
           "multiplier": 1.5,
           "source": "7% drop"
         },
         {
           "id": "rung-drop-2",
-          "level": 256.9438,
+          "level": 287.992,
           "multiplier": 2.0,
           "source": "7% drop"
         }
@@ -2914,20 +2914,20 @@
       "is_etf": false,
       "ladder": [
         {
-          "id": "trend-start",
-          "level": 297.0792,
+          "id": "low-1",
+          "level": 326.9323,
           "multiplier": 1.0,
-          "source": "downtrend: 7% below 319.44"
+          "source": "near 20-day low (+3%)"
         },
         {
           "id": "rung-drop-1",
-          "level": 276.2837,
+          "level": 309.6688,
           "multiplier": 1.5,
           "source": "7% drop"
         },
         {
           "id": "rung-drop-2",
-          "level": 256.9438,
+          "level": 287.992,
           "multiplier": 2.0,
           "source": "7% drop"
         }
@@ -2956,29 +2956,29 @@
         "rung1_cap": 326.9323
       },
       "mas": {
-        "100": 407.4340005493164,
-        "150": 413.27413370768227,
-        "200": 401.8537504577637,
-        "250": 389.45548010253907,
-        "60": 396.94500020345055
+        "100": 406.9813006591797,
+        "150": 413.0214003499349,
+        "200": 401.9495004272461,
+        "250": 389.71452014160155,
+        "60": 395.4021672566732
       },
       "name": "Taiwan Semiconductor",
       "new_triggers_custom_today": [],
       "new_triggers_sell_today": [],
       "new_triggers_today": [],
       "next_rung": {
-        "id": "trend-start",
-        "level": 297.0792,
+        "id": "low-1",
+        "level": 326.9323,
         "multiplier": 1.0,
-        "source": "downtrend: 7% below 319.44"
+        "source": "near 20-day low (+3%)"
       },
       "period": {
-        "key": "2026-W51",
-        "start_date": "2026-12-14",
+        "key": "2026-W52",
+        "start_date": "2026-12-21",
         "type": "weekly"
       },
-      "price": 355.05999755859375,
-      "price_date": "2026-12-18",
+      "price": 358.0400085449219,
+      "price_date": "2026-12-21",
       "sell_rungs_today": [
         {
           "id": "sell-694.2-sell-1/5-(30%-above-fair-value-534)",
@@ -2993,19 +2993,19 @@
       "tier": "T1",
       "trend_guard": {
         "active": true,
-        "anchor": 319.44,
+        "anchor": 358.04,
         "anchor_source": "price at period start",
-        "ceiling": 297.0792,
+        "ceiling": 332.9772,
         "drop_step_pct": 7.0,
         "signals": {
           "below_long_ma": true,
           "below_short_ma": true,
           "downtrend": true,
           "long_ma": 200,
-          "price": 319.44,
+          "price": 358.04,
           "short_ma": 60,
           "short_ma_falling": true,
-          "short_ma_slope_pct": -3.49,
+          "short_ma_slope_pct": -3.97,
           "slope_lookback": 10
         }
       },
@@ -3014,14 +3014,14 @@
         "below_short_ma": true,
         "downtrend": true,
         "long_ma": 200,
-        "price": 355.06,
+        "price": 358.04,
         "short_ma": 60,
         "short_ma_falling": true,
-        "short_ma_slope_pct": -3.96,
+        "short_ma_slope_pct": -3.97,
         "slope_lookback": 10
       },
-      "vs_fair_value_pct": 50.4,
-      "vs_target_pct": 53.68
+      "vs_fair_value_pct": 49.15,
+      "vs_target_pct": 52.4
     },
     "V": {
       "base_ladder": [
@@ -3126,11 +3126,11 @@
         "rung1_cap": 413.9261
       },
       "mas": {
-        "100": 393.2481015014648,
-        "150": 375.1813348388672,
-        "200": 359.3488505554199,
-        "250": 353.81552014160155,
-        "60": 408.76466674804686
+        "100": 393.91240173339844,
+        "150": 375.8484014892578,
+        "200": 359.9255506896973,
+        "250": 354.1379602050781,
+        "60": 409.85333353678385
       },
       "name": "Visa",
       "new_triggers_custom_today": [],
@@ -3147,8 +3147,8 @@
         "start_date": "2026-12-14",
         "type": "biweekly"
       },
-      "price": 428.2099914550781,
-      "price_date": "2026-12-18",
+      "price": 432.70001220703125,
+      "price_date": "2026-12-21",
       "sell_rungs_today": [
         {
           "id": "sell-429.0-sell-1/5-(30%-above-fair-value-330)",
@@ -3180,14 +3180,14 @@
         "below_short_ma": false,
         "downtrend": false,
         "long_ma": 200,
-        "price": 428.21,
+        "price": 432.7,
         "short_ma": 60,
         "short_ma_falling": false,
         "short_ma_slope_pct": 2.49,
         "slope_lookback": 10
       },
-      "vs_fair_value_pct": -22.94,
-      "vs_target_pct": -0.66
+      "vs_fair_value_pct": -23.73,
+      "vs_target_pct": -1.69
     },
     "VITL": {
       "buy_enabled": false,
@@ -3219,11 +3219,11 @@
       },
       "low_zone": null,
       "mas": {
-        "100": 9.878500032424927,
-        "150": 10.388066685994467,
-        "200": 11.108850002288818,
-        "250": 14.438959976196289,
-        "60": 9.118166748682658
+        "100": 9.852200031280518,
+        "150": 10.398733355204264,
+        "200": 11.058800005912781,
+        "250": 14.347799983978271,
+        "60": 9.117000087102253
       },
       "name": "Vital Farms",
       "new_triggers_custom_today": [],
@@ -3235,8 +3235,8 @@
         "start_date": "2026-12-01",
         "type": "monthly"
       },
-      "price": 9.649999618530273,
-      "price_date": "2026-12-18",
+      "price": 9.880000114440918,
+      "price_date": "2026-12-21",
       "sell_rungs_today": [
         {
           "id": "sell-14.5-sell-half",
@@ -3257,8 +3257,8 @@
       "ticker": "VITL",
       "tier": "T9",
       "trend_guard": null,
-      "vs_fair_value_pct": 92.02,
-      "vs_target_pct": 57.51
+      "vs_fair_value_pct": 87.55,
+      "vs_target_pct": 53.85
     },
     "XLV": {
       "base_ladder": [
@@ -3353,11 +3353,11 @@
         "rung1_cap": 181.1667
       },
       "mas": {
-        "100": 175.08439987182618,
-        "150": 168.61173319498698,
-        "200": 163.17855003356934,
-        "250": 161.86220007324218,
-        "60": 179.24683354695637
+        "100": 175.2297998046875,
+        "150": 168.82733317057293,
+        "200": 163.3053500366211,
+        "250": 161.95324005126952,
+        "60": 179.36950022379557
       },
       "name": "Health Care Select Sector SPDR",
       "new_triggers_custom_today": [],
@@ -3374,8 +3374,8 @@
         "start_date": "2026-12-14",
         "type": "biweekly"
       },
-      "price": 178.0399932861328,
-      "price_date": "2026-12-18",
+      "price": 178.05999755859375,
+      "price_date": "2026-12-21",
       "sell_rungs_today": [],
       "ticker": "XLV",
       "tier": "T3.5",
@@ -3398,10 +3398,10 @@
         "below_short_ma": true,
         "downtrend": false,
         "long_ma": 200,
-        "price": 178.04,
+        "price": 178.06,
         "short_ma": 60,
         "short_ma_falling": false,
-        "short_ma_slope_pct": 1.1,
+        "short_ma_slope_pct": 0.97,
         "slope_lookback": 10
       }
     }
