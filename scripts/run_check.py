@@ -13,10 +13,12 @@ from zoneinfo import ZoneInfo
 
 from common import load_rules, load_state, load_stocks, save_state
 from engine import evaluate_custom_targets, evaluate_sell_targets, evaluate_stock
-from fetch_prices import get_history
+from fetch_prices import get_daily_lows, get_history
 from indicators import moving_averages, recent_low, trend_signals
 
 MA_WINDOWS = [60, 100, 150, 200, 250]
+# Sessions of daily lows to keep: longer than a broker's 90-day GTC order.
+LOWS_KEEP = 70
 
 
 def pct_diff(price: float, ref: float | None) -> float | None:
@@ -69,12 +71,15 @@ def fair_value_sell_target(stock: dict, rules: dict) -> dict | None:
     }
 
 
-def session_low(price_date: dt.date, snap: tuple[dt.date, float] | None) -> float | None:
-    """The intraday low of the session whose close we are evaluating, if the
-    snapshots caught one -- a rung touched intraday counts as reached."""
-    if snap and snap[0] == price_date:
-        return snap[1]
-    return None
+def merged_daily_lows(ticker: str, prev: dict | None) -> dict[str, float]:
+    """Every recent session's low: what earlier runs and snapshots recorded,
+    corrected by the official daily lows whenever they can be fetched."""
+    lows = dict((prev or {}).get("daily_lows") or {})
+    try:
+        lows.update(get_daily_lows(ticker))
+    except Exception as exc:  # noqa: BLE001
+        print(f"[{ticker}] daily lows fetch failed, keeping recorded ones: {exc}", file=sys.stderr)
+    return {d: lows[d] for d in sorted(lows)[-LOWS_KEEP:]}
 
 
 def main() -> int:
@@ -105,6 +110,7 @@ def main() -> int:
         price_date, price = history[-1]
         mas = moving_averages(history, MA_WINDOWS)
         base_amount = rules["tiers"][tier]["base_amount"]
+        daily_lows = merged_daily_lows(ticker, prev_stocks.get(ticker))
 
         result = evaluate_stock(
             tier=tier,
@@ -117,13 +123,15 @@ def main() -> int:
             overrides=stock.get("ladder") or {},
             trend=trend_signals(history, rules.get("trend_guard") or {}),
             is_etf=bool(stock.get("is_etf")),
-            session_low=session_low(price_date, intraday_snapshot(prev_stocks.get(ticker))),
+            # A rung touched intraday counts as reached.
+            session_low=daily_lows.get(price_date.isoformat()),
             recent_low=recent_low(
                 history,
                 int((rules.get("low_zone") or {}).get("lookback", 20)),
                 intraday_snapshot(prev_stocks.get(ticker)),
             ),
         )
+        result["daily_lows"] = daily_lows
         result["ticker"] = ticker
         result["name"] = stock.get("name", ticker)
         result["is_etf"] = bool(stock.get("is_etf"))

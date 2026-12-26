@@ -2,6 +2,7 @@
  "currency": "SGD",
  "stocks": {
   "AMD": {
+   "lows": {},
    "period": "2026-B25",
    "rungs": [
     {
@@ -116,6 +117,7 @@
    "tier": "T3"
   },
   "AMZN": {
+   "lows": {},
    "period": "2026-B25",
    "rungs": [
     {
@@ -230,6 +232,7 @@
    "tier": "T3"
   },
   "ASML": {
+   "lows": {},
    "period": "2026-B25",
    "rungs": [
     {
@@ -344,6 +347,7 @@
    "tier": "T3.5"
   },
   "ASTS": {
+   "lows": {},
    "period": "2026-12",
    "rungs": [],
    "sells": [
@@ -358,6 +362,7 @@
    "tier": "T5"
   },
   "AVGO": {
+   "lows": {},
    "period": "2026-W52",
    "rungs": [
     {
@@ -490,6 +495,7 @@
    "tier": "T1"
   },
   "BRK-B": {
+   "lows": {},
    "period": "2026-12",
    "rungs": [],
    "sells": [
@@ -504,6 +510,7 @@
    "tier": "T9"
   },
   "DUOL": {
+   "lows": {},
    "period": "2026-12",
    "rungs": [],
    "sells": [
@@ -518,6 +525,7 @@
    "tier": "T9"
   },
   "FXI": {
+   "lows": {},
    "period": "2026-12",
    "rungs": [],
    "sells": [
@@ -532,6 +540,7 @@
    "tier": "T5"
   },
   "GOOG": {
+   "lows": {},
    "period": "2026-B25",
    "rungs": [
     {
@@ -646,6 +655,7 @@
    "tier": "T3"
   },
   "GRAB": {
+   "lows": {},
    "period": "2026-12",
    "rungs": [],
    "sells": [
@@ -660,6 +670,7 @@
    "tier": "T5"
   },
   "HIMS": {
+   "lows": {},
    "period": "2026-12",
    "rungs": [],
    "sells": [
@@ -680,6 +691,7 @@
    "tier": "T9"
   },
   "IGV": {
+   "lows": {},
    "period": "2026-B25",
    "rungs": [
     {
@@ -787,6 +799,7 @@
    "tier": "T2"
   },
   "META": {
+   "lows": {},
    "period": "2026-B25",
    "rungs": [
     {
@@ -901,6 +914,7 @@
    "tier": "T2"
   },
   "MSFT": {
+   "lows": {},
    "period": "2026-B25",
    "rungs": [
     {
@@ -1015,6 +1029,7 @@
    "tier": "T2"
   },
   "NBIS": {
+   "lows": {},
    "period": "2026-B25",
    "rungs": [
     {
@@ -1129,6 +1144,7 @@
    "tier": "T3.5"
   },
   "NU": {
+   "lows": {},
    "period": "2026-12",
    "rungs": [],
    "sells": [
@@ -1143,6 +1159,7 @@
    "tier": "T9"
   },
   "NVDA": {
+   "lows": {},
    "period": "2026-W52",
    "rungs": [
     {
@@ -1257,6 +1274,7 @@
    "tier": "T1"
   },
   "OSCR": {
+   "lows": {},
    "period": "2026-12",
    "rungs": [],
    "sells": [
@@ -1271,6 +1289,7 @@
    "tier": "T5"
   },
   "PLTR": {
+   "lows": {},
    "period": "2026-B25",
    "rungs": [
     {
@@ -1385,6 +1404,7 @@
    "tier": "T2"
   },
   "PYPL": {
+   "lows": {},
    "period": "2026-12",
    "rungs": [],
    "sells": [
@@ -1399,6 +1419,7 @@
    "tier": "T9"
   },
   "RKLB": {
+   "lows": {},
    "period": "2026-B25",
    "rungs": [
     {
@@ -1513,6 +1534,7 @@
    "tier": "T3"
   },
   "SOFI": {
+   "lows": {},
    "period": "2026-12",
    "rungs": [],
    "sells": [
@@ -1527,6 +1549,7 @@
    "tier": "T5"
   },
   "TSM": {
+   "lows": {},
    "period": "2026-W52",
    "rungs": [
     {
@@ -1641,6 +1664,7 @@
    "tier": "T1"
   },
   "V": {
+   "lows": {},
    "period": "2026-B25",
    "rungs": [
     {
@@ -1773,6 +1797,7 @@
    "tier": "T3.5"
   },
   "VITL": {
+   "lows": {},
    "period": "2026-12",
    "rungs": [],
    "sells": [
@@ -1793,6 +1818,7 @@
    "tier": "T9"
   },
   "XLV": {
+   "lows": {},
    "period": "2026-B25",
    "rungs": [
     {

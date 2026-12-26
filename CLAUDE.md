@@ -158,13 +158,21 @@ order, a fill of the placed order, and the deepest reached-unbought rung as
 - A placed order (`order|TICKER`) is a fixed broker price. Fills are judged
   and recorded at `mark.level`; the panel only suggests moving it DOWN (by
   more than `order_amend_pct`), never up.
+- Fill detection is `findFill`: placed price vs. `daily_lows` of every
+  session since `placedAt` (New York dates) plus the live day low. Never
+  infer a fill from `fired_this_period` or from today's low alone: both are
+  gone after a period reset / the next day, and TSM and NVDA orders that
+  had filled at the broker kept showing as open (2026-12-26). A fill only
+  sets the floor for the period its date falls in. `api/notify.js` has a copy.
 
 ## Intraday lows (2026-11-12)
 
 `market-open-price-check.yml` now runs hourly through the session and
 records `intraday_low` / `intraday_low_date` (lowest 1-minute low of that New
-York session). `run_check.py` passes it as `session_low` when it matches the
-close's date, and the engine fires rungs on `min(close, session_low)`.
+York session), and copies it into `daily_lows` ({date: low}, last 70 sessions).
+`run_check.py` carries `daily_lows` over, corrects it with Yahoo's official
+daily lows (not stooq's, which are dividend-adjusted), and passes the close
+date's low as `session_low`; the engine fires on `min(close, session_low)`.
 `/api/quote` returns `dayLow` for the page. Both workflows share the
 `state-writer` concurrency group because both push `data/state.json`.
 

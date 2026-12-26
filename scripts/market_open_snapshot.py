@@ -69,6 +69,8 @@ def main() -> int:
             low = min(low, entry["intraday_low"])
         entry["intraday_low"] = low
         entry["intraday_low_date"] = session
+        # Also into the per-session record, which survives the daily run.
+        entry.setdefault("daily_lows", {})[session] = round(low, 4)
         fetched += 1
 
     if fetched:

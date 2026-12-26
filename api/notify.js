@@ -21,10 +21,23 @@ const { sendAll } = require("../lib/push");
 const TICKS_KEY = "moomooinvest:ticks";
 const SENT_KEY = "moomooinvest:push:sent";
 const KEEP_SENT_DAYS = 45;
+// Keep equal to order_amend_pct in config/rules.yaml.
+const AMEND_PCT = 2;
 
 function etDate(iso) {
-  const d = iso ? new Date(iso) : new Date();
+  const d = iso === undefined || iso === null ? new Date() : new Date(iso);
   return new Intl.DateTimeFormat("en-CA", { timeZone: "America/New_York" }).format(d);
+}
+
+// Same as findFill in the page (scripts/build_dashboard.py): the first
+// session since the order was placed whose low reached its price.
+function findFill(mark, lows, low, liveDate) {
+  const since = etDate(mark.placedAt || 0);
+  const counts = (d) => d >= since && d > (mark.notFilledThrough || "");
+  for (const d of Object.keys(lows).sort()) {
+    if (counts(d) && lows[d] <= mark.level) return { date: d, low: lows[d] };
+  }
+  return low <= mark.level && counts(liveDate) ? { date: liveDate, low } : null;
 }
 
 const usd = (v) => "$" + Number(v).toFixed(2);
@@ -47,9 +60,9 @@ function events(ticker, plan, q, ticks, currency) {
     .map((e) => parseFloat(e.level))
     .filter((v) => isFinite(v));
   const mark = ticks[`order|${ticker}`];
-  const filled = mark && low <= mark.level;
-  if (filled) used.push(mark.level);
-  const floor = used.length ? Math.min(...used) : Infinity;
+  const filled = mark ? findFill(mark, plan.lows || {}, low, today) : null;
+  if (filled && filled.date >= (plan.start || "")) used.push(mark.level);
+  const floor = used.length ? Math.min(...used) * (1 - AMEND_PCT / 100) : Infinity;
   const avail = plan.rungs.filter((r) => r.level < floor * (1 - 1e-9));
   const hits = avail.filter((r) => low <= r.level);
 
@@ -57,7 +70,7 @@ function events(ticker, plan, q, ticks, currency) {
     out.push({
       key: `fill|${ticker}|${mark.rungId}|${mark.placedAt}`,
       title: `${ticker}: your ${usd(mark.level)} order should have filled`,
-      body: `Day low ${usd(low)}, now ${usd(price)}. Open the dashboard to place the next order.`,
+      body: `Low ${usd(filled.low)} on ${filled.date}, now ${usd(price)}. Open the dashboard to place the next order.`,
     });
   }
   if (hits.length) {

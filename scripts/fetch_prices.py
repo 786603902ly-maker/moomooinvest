@@ -13,6 +13,7 @@ import csv
 import datetime as dt
 import io
 import json
+import sys
 import urllib.request
 from zoneinfo import ZoneInfo
 
@@ -68,6 +69,30 @@ def _fetch_yahoo(ticker: str) -> list[tuple[dt.date, float]]:
     if not out:
         raise FetchError(f"yahoo: parsed 0 rows for {ticker}")
     return sorted(out)
+
+
+def get_daily_lows(ticker: str) -> dict[str, float]:
+    """{"YYYY-MM-DD": low} for the last few months of sessions.
+
+    What decides whether a standing limit order filled: the low of every
+    session since it was placed, not the close and not one snapshot. Yahoo
+    only -- stooq back-adjusts its history for dividends, which would make a
+    past low read lower than the price that actually traded.
+    """
+    url = (
+        "https://query1.finance.yahoo.com/v8/finance/chart/"
+        f"{ticker}?range=6mo&interval=1d"
+    )
+    req = urllib.request.Request(url, headers=HEADERS)
+    with urllib.request.urlopen(req, timeout=20) as resp:
+        payload = json.load(resp)
+    result = payload["chart"]["result"][0]
+    lows = result["indicators"]["quote"][0]["low"]
+    return {
+        dt.datetime.fromtimestamp(ts, tz=dt.timezone.utc).astimezone(NY).date().isoformat(): round(float(low), 4)
+        for ts, low in zip(result["timestamp"], lows)
+        if low is not None
+    }
 
 
 def get_intraday_quote(ticker: str) -> tuple[dt.datetime, float, float | None]:
@@ -192,6 +217,11 @@ def get_history(ticker: str) -> tuple[list[tuple[dt.date, float]], str | None]:
         return [], "live fetch failed (" + "; ".join(errors) + ") and no cached data available"
 
     history = sorted(merged.items())
+    if history[-1][0] < cutoff:
+        # Not an error (a holiday looks the same), but say so: a source that
+        # fails or lags is otherwise invisible while another one succeeds.
+        print(f"[{ticker}] latest close {history[-1][0]}, expected {cutoff}; {'; '.join(errors) or 'no source had it'}",
+              file=sys.stderr)
     if not fetched_any:
         return history, "live fetch failed (" + "; ".join(errors) + "), using cached data"
     _save_cache(ticker, history)

@@ -376,7 +376,23 @@ function planTickId(ticker, r){
   return ticker + "|" + r.id + "|" + (r.hit || etDateStr());
 }
 
-function orderState(plan, price, ticks, dayLow){
+// The session a placed order was reached in: the first one, from the day it
+// was placed, whose low is at or below its price -- or null. `lows` is
+// {date: low} per finished session, `low`/`liveDate` the live quote's.
+// Looking at prices rather than at which rungs fired is the point: ladders
+// are rebuilt every period, and a fill from last week must not be forgotten
+// with last week's ladder. Mirrored in api/notify.js.
+function findFill(mark, lows, low, liveDate){
+  const since = etDateStr(new Date(mark.placedAt || 0));
+  const counts = d => d >= since && d > (mark.notFilledThrough || "");
+  for(const d of Object.keys(lows).sort()){
+    if(counts(d) && lows[d] <= mark.level) return {date: d, low: lows[d]};
+  }
+  if(isFinite(low) && low <= mark.level && counts(liveDate)) return {date: liveDate, low};
+  return null;
+}
+
+function orderState(plan, price, ticks, dayLow, liveDate){
   const live = isFinite(price);
   const low = live && isFinite(dayLow) ? Math.min(dayLow, price) : price;
   const below = (rungs, lvl) => rungs.filter(r => r.level < lvl * (1 - 1e-9));
@@ -389,21 +405,21 @@ function orderState(plan, price, ticks, dayLow){
     .filter(e => e && e.kind !== "order" && e.ticker === plan.ticker && (e.firstHit || "") >= plan.start)
     .map(e => parseFloat(e.level)).filter(isFinite);
 
-  // Your placed order is a fixed price at the broker. It filled if price
-  // traded at or below THAT price -- whatever the rung it came from says now.
+  // Your placed order is a fixed price at the broker, good until it fills:
+  // it filled in the first session since you placed it whose low reached
+  // THAT price. A fill belongs to the period it happened in.
   const mark = ticks["order|" + plan.ticker] || null;
+  const fill = mark ? findFill(mark, plan.lows || {}, low, liveDate) : null;
   let filled = null;
-  if(mark){
-    const since = (mark.placedAt || "").slice(0, 10);
-    const hitByClose = plan.rungs.some(r =>
-      r.fired && (r.hit || "") >= since && r.level <= mark.level * (1 + 1e-6));
-    if((live && low <= mark.level) || hitByClose){
-      filled = {id: "order-" + mark.level, level: mark.level, mult: mark.mult, amount: mark.amount,
-                source: "your limit order", hit: ""};
-      usedLevels.push(mark.level);
-    }
+  if(fill){
+    filled = {id: "order-" + mark.level, level: mark.level, mult: mark.mult, amount: mark.amount,
+              source: "your limit order", hit: fill.date, low: fill.low};
+    if(fill.date >= plan.start) usedLevels.push(mark.level);
   }
-  const floor = usedLevels.length ? Math.min(...usedLevels) : Infinity;
+  // A rung within ORDER_AMEND_PCT of a level you already used is the same
+  // level, not a deeper one.
+  const apart = 1 - ORDER_AMEND_PCT / 100;
+  const floor = usedLevels.length ? Math.min(...usedLevels) * apart : Infinity;
   const avail = below(plan.rungs, floor);   // highest first
 
   // Price is at or below a rung right now: offer the deepest such one.
@@ -430,7 +446,7 @@ function orderState(plan, price, ticks, dayLow){
                source: mark.source, fired: false};
     }
   }
-  const then = order ? below(avail, order.level)[0] || null : null;
+  const then = order ? below(avail, order.level * apart)[0] || null : null;
   return {next: order, ladderNext: next, then, mark, filled, buyNow, touched, low, moved, keep};
 }
 
@@ -494,7 +510,8 @@ function renderOrderSheet(ticks){
     const plan = JSON.parse(li.dataset.plan);
     const price = cardPrice(plan.ticker);
     const card = document.querySelector('.card[data-ticker="' + plan.ticker + '"]');
-    const st = orderState(plan, price, ticks, card ? parseFloat(card.dataset.dayLow) : NaN);
+    const st = orderState(plan, price, ticks,
+      card ? parseFloat(card.dataset.dayLow) : NaN, (card && card.dataset.liveDate) || etDateStr());
     const lines = [];
 
     if(st.buyNow){
@@ -513,8 +530,9 @@ function renderOrderSheet(ticks){
     }
     if(st.filled){
       lines.push(line("filled",
-        '✓ Your ' + fmtLivePrice(st.filled.level) + ' order was reached (day low ' + fmtLivePrice(st.low) +
-        ') &mdash; counts as a buy this period', []));
+        '✓ Your ' + fmtLivePrice(st.filled.level) + ' order filled ' + st.filled.hit + ' (low ' + fmtLivePrice(st.filled.low) +
+        ')' + (st.filled.hit >= plan.start ? ' &mdash; counts as a buy this period' : ''),
+        [["not-filled", "not filled"]]));
     }
 
     if(st.next){
@@ -590,6 +608,10 @@ document.addEventListener("click", (e)=>{
                  amount: st.mark.amount, source: "your limit order", hit: ""};
       changes.push([planTickId(plan.ticker, r), buyEntry(plan, r)]);
       changes.push([key, null]);
+    } else if(act === "not-filled" && st.filled){
+      // The broker says otherwise (a bad print, an order that wasn't in yet):
+      // keep the order standing and only look at sessions after this one.
+      changes.push([key, {...st.mark, notFilledThrough: st.filled.hit}]);
     } else if(act === "clear"){
       changes.push([key, null]);
     }
@@ -860,6 +882,9 @@ function applyQuote(card, quote){
   if(typeof price !== "number" || !isFinite(price)) return;
 
   card.dataset.live = String(price);
+  // The session the quote (and its day low) belongs to: before the open and
+  // on weekends that is the previous one, not today.
+  if(quote.at) card.dataset.liveDate = etDateStr(new Date(quote.at));
   if(typeof quote.dayLow === "number" && isFinite(quote.dayLow)) card.dataset.dayLow = String(quote.dayLow);
   const priceEl = card.querySelector(".price");
   if(priceEl) priceEl.textContent = fmtLivePrice(price);
@@ -921,10 +946,10 @@ function applyQuote(card, quote){
 // Only while the market is open: outside the session "today in New York"
 // may not be a trading day, and an id carrying a non-trading date would
 // never be matched by a later run.
-function etDateStr(){
+function etDateStr(when){
   return new Intl.DateTimeFormat("en-CA", {
     timeZone: "America/New_York", year: "numeric", month: "2-digit", day: "2-digit",
-  }).format(new Date());
+  }).format(when || new Date());
 }
 
 // Keep a rung's checkbox in step with the live price.
@@ -1329,7 +1354,7 @@ def order_plan(ticker: str, s: dict, rules: dict) -> dict | None:
     period = s.get("period") or {}
     return {"ticker": ticker, "tier": s.get("tier"), "rungs": rungs,
             "refresh": period.get("type"), "start": period.get("start_date") or "",
-            "reset": next_reset(period)}
+            "reset": next_reset(period), "lows": s.get("daily_lows") or {}}
 
 
 def export_plans(stocks_state: dict, stocks_cfg: dict, rules: dict) -> dict:
@@ -1353,6 +1378,7 @@ def export_plans(stocks_state: dict, stocks_cfg: dict, rules: dict) -> dict:
             "period": (s.get("period") or {}).get("key"),
             "start": (s.get("period") or {}).get("start_date") or "",
             "rungs": (plan or {}).get("rungs", []),
+            "lows": (plan or {}).get("lows", {}),
             "sells": sells,
         }
     return {"currency": rules.get("currency", "SGD"), "stocks": out}

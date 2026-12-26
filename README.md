@@ -576,6 +576,15 @@ Per row (USD prices; amounts are the rule's SGD amounts, no FX conversion):
   order down to $Y"); it never asks you to raise a buy order (2026-11-19).
   Within a period the low-zone low only goes down, so unfired rungs no
   longer drift up as old lows roll out of the 20-day window.
+- Fills are remembered (2026-12-26). An order counts as filled in the first
+  session since you placed it whose low reached its price, checked against
+  every session's official daily low (`daily_lows` in `state.json`), so it
+  no longer matters whether you opened the page that day or whether the
+  ladder has reset since. The row keeps saying "filled DATE" until you place
+  the next order. **not filled** overrules it when moomoo disagrees.
+- Two levels within `order_amend_pct` (2%) of each other are the same level:
+  after a fill the next order is always at least that much lower within the
+  same period.
 - A fill is judged and recorded at the price you placed, and what counts as
   bought/skipped is read from your recorded buys since the period started
   (by price, not rung id -- ids are reused by the next period's ladder).
