@@ -26,6 +26,8 @@ jobs:
   smoke:
     runs-on: ubuntu-latest
     steps:
+      - uses: actions/checkout@v4
+
       - name: Dashboard page responds
         run: |
           code=$(curl -sS -o /tmp/page.html -w '%{http_code}' --max-time 30 "$SITE/")
@@ -70,6 +72,11 @@ jobs:
           code=$(curl -sS -o /tmp/plans.json -w '%{http_code}' --max-time 30 "$SITE/dashboard/plans.json")
           echo "GET /dashboard/plans.json -> HTTP $code"
           test "$code" = "200" || { echo "::error::plans.json not served"; exit 1; }
+          # Is the live page the build that is in the repo right now?
+          curl -sS --max-time 30 "$SITE/dashboard/plans.json" | cmp - dashboard/plans.json \
+            && echo "live plans.json matches the repo" \
+            || echo "::warning::live plans.json differs from the repo -- Vercel may still be deploying"
+          curl -sS --max-time 30 "$SITE/" | grep -c "function findFill" | sed 's/^/pages with findFill: /'
 
       - name: Installable as an app (PWA assets)
         run: |
