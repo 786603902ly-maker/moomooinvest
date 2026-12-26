@@ -578,7 +578,8 @@ Per row (USD prices; amounts are the rule's SGD amounts, no FX conversion):
   longer drift up as old lows roll out of the 20-day window.
 - Fills are remembered (2026-12-26). An order counts as filled in the first
   session since you placed it whose low reached its price, checked against
-  every session's official daily low (`daily_lows` in `state.json`), so it
+  every session's official daily low (`daily_lows` in `state.json`) and the
+  pre-market/after-hours low (`extended_lows`, 15-minute closes), so it
   no longer matters whether you opened the page that day or whether the
   ladder has reset since. The row keeps saying "filled DATE" until you place
   the next order. **not filled** overrules it when moomoo disagrees.

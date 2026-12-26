@@ -102,6 +102,32 @@ def get_daily_lows(ticker: str) -> dict[str, float]:
     }
 
 
+def get_extended_lows(ticker: str) -> dict[str, float]:
+    """{"YYYY-MM-DD": low} of pre-market and after-hours trading.
+
+    The user's orders fill there too: TSM 316.94 filled on 2026-12-15 after
+    hours, while the regular session only got to 317.30. Uses the lowest
+    15-minute CLOSE, not the bars' lows: thin trading prints stray lows (that
+    same week showed TSM at 298.11 and, on a 337 day, 316.26).
+    """
+    url = (
+        "https://query1.finance.yahoo.com/v8/finance/chart/"
+        f"{ticker}?range=60d&interval=15m&includePrePost=true"
+    )
+    req = urllib.request.Request(url, headers=HEADERS)
+    with urllib.request.urlopen(req, timeout=20) as resp:
+        payload = json.load(resp)
+    result = payload["chart"]["result"][0]
+    out: dict[str, float] = {}
+    for ts, close in zip(result["timestamp"], result["indicators"]["quote"][0]["close"]):
+        at = dt.datetime.fromtimestamp(ts, tz=dt.timezone.utc).astimezone(NY)
+        if close is None or dt.time(9, 30) <= at.time() < dt.time(16, 0):
+            continue
+        day = at.date().isoformat()
+        out[day] = min(out.get(day, float("inf")), round(float(close), 4))
+    return out
+
+
 def get_intraday_quote(ticker: str) -> tuple[dt.datetime, float, float | None]:
     """Return (utc_timestamp, price, session_low) for the most recent intraday tick.
 

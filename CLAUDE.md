@@ -162,7 +162,10 @@ order, a fill of the placed order, and the deepest reached-unbought rung as
   session since `placedAt` (New York dates) plus the live day low. Never
   infer a fill from `fired_this_period` or from today's low alone: both are
   gone after a period reset / the next day, and TSM and NVDA orders that
-  had filled at the broker kept showing as open (2026-12-26). A fill only
+  had filled at the broker kept showing as open (2026-12-26). It also checks
+  `extended_lows` (the user's orders fill pre/after-hours; 15-minute closes,
+  since the bars' lows contain stray prints) and ignores a session that was
+  already over when the order was placed. A fill only
   sets the floor for the period its date falls in. `api/notify.js` has a copy.
 
 ## Intraday lows (2026-11-12)

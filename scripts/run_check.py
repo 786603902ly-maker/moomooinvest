@@ -13,7 +13,7 @@ from zoneinfo import ZoneInfo
 
 from common import load_rules, load_state, load_stocks, save_state
 from engine import evaluate_custom_targets, evaluate_sell_targets, evaluate_stock
-from fetch_prices import get_daily_lows, get_history
+from fetch_prices import get_daily_lows, get_extended_lows, get_history
 from indicators import moving_averages, recent_low, trend_signals
 
 MA_WINDOWS = [60, 100, 150, 200, 250]
@@ -71,14 +71,14 @@ def fair_value_sell_target(stock: dict, rules: dict) -> dict | None:
     }
 
 
-def merged_daily_lows(ticker: str, prev: dict | None) -> dict[str, float]:
-    """Every recent session's low: what earlier runs and snapshots recorded,
-    corrected by the official daily lows whenever they can be fetched."""
-    lows = dict((prev or {}).get("daily_lows") or {})
+def merged_lows(ticker: str, prev: dict | None, field: str, fetch) -> dict[str, float]:
+    """Every recent session's low (`field` in state.json): what earlier runs
+    and snapshots recorded, corrected by the source's whenever it answers."""
+    lows = dict((prev or {}).get(field) or {})
     try:
-        lows.update(get_daily_lows(ticker))
+        lows.update(fetch(ticker))
     except Exception as exc:  # noqa: BLE001
-        print(f"[{ticker}] daily lows fetch failed, keeping recorded ones: {exc}", file=sys.stderr)
+        print(f"[{ticker}] {field} fetch failed, keeping recorded ones: {exc}", file=sys.stderr)
     return {d: lows[d] for d in sorted(lows)[-LOWS_KEEP:]}
 
 
@@ -110,7 +110,7 @@ def main() -> int:
         price_date, price = history[-1]
         mas = moving_averages(history, MA_WINDOWS)
         base_amount = rules["tiers"][tier]["base_amount"]
-        daily_lows = merged_daily_lows(ticker, prev_stocks.get(ticker))
+        daily_lows = merged_lows(ticker, prev_stocks.get(ticker), "daily_lows", get_daily_lows)
 
         result = evaluate_stock(
             tier=tier,
@@ -132,6 +132,7 @@ def main() -> int:
             ),
         )
         result["daily_lows"] = daily_lows
+        result["extended_lows"] = merged_lows(ticker, prev_stocks.get(ticker), "extended_lows", get_extended_lows)
         result["ticker"] = ticker
         result["name"] = stock.get("name", ticker)
         result["is_etf"] = bool(stock.get("is_etf"))

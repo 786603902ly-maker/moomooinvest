@@ -31,11 +31,16 @@ function etDate(iso) {
 
 // Same as findFill in the page (scripts/build_dashboard.py): the first
 // session since the order was placed whose low reached its price.
-function findFill(mark, lows, low, liveDate) {
-  const since = etDate(mark.placedAt || 0);
-  const counts = (d) => d >= since && d > (mark.notFilledThrough || "");
-  for (const d of Object.keys(lows).sort()) {
-    if (counts(d) && lows[d] <= mark.level) return { date: d, low: lows[d] };
+function findFill(mark, plan, low, liveDate) {
+  const placed = new Date(mark.placedAt || 0);
+  const day = etDate(placed);
+  const hour = +new Intl.DateTimeFormat("en-US", { timeZone: "America/New_York", hour: "numeric", hourCycle: "h23" }).format(placed);
+  const counts = (d) => (d > day || (d === day && hour < 16)) && d > (mark.notFilledThrough || "");
+  const lows = plan.lows || {}, ext = plan.extLows || {};
+  for (const d of [...new Set([...Object.keys(lows), ...Object.keys(ext)])].sort()) {
+    if (!counts(d)) continue;
+    if (lows[d] <= mark.level) return { date: d, low: lows[d] };
+    if (d > day && ext[d] <= mark.level) return { date: d, low: ext[d], ext: true };
   }
   return low <= mark.level && counts(liveDate) ? { date: liveDate, low } : null;
 }
@@ -60,7 +65,7 @@ function events(ticker, plan, q, ticks, currency) {
     .map((e) => parseFloat(e.level))
     .filter((v) => isFinite(v));
   const mark = ticks[`order|${ticker}`];
-  const filled = mark ? findFill(mark, plan.lows || {}, low, today) : null;
+  const filled = mark ? findFill(mark, plan, low, today) : null;
   if (filled && filled.date >= (plan.start || "")) used.push(mark.level);
   const floor = used.length ? Math.min(...used) * (1 - AMEND_PCT / 100) : Infinity;
   const avail = plan.rungs.filter((r) => r.level < floor * (1 - 1e-9));

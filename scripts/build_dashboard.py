@@ -378,15 +378,22 @@ function planTickId(ticker, r){
 
 // The session a placed order was reached in: the first one, from the day it
 // was placed, whose low is at or below its price -- or null. `lows` is
-// {date: low} per finished session, `low`/`liveDate` the live quote's.
+// {date: low} per regular session, `extLows` the same for pre-market and
+// after-hours (orders fill there too), `low`/`liveDate` the live quote's.
+// A session already over when you placed the order can't have filled it.
 // Looking at prices rather than at which rungs fired is the point: ladders
 // are rebuilt every period, and a fill from last week must not be forgotten
 // with last week's ladder. Mirrored in api/notify.js.
-function findFill(mark, lows, low, liveDate){
-  const since = etDateStr(new Date(mark.placedAt || 0));
-  const counts = d => d >= since && d > (mark.notFilledThrough || "");
-  for(const d of Object.keys(lows).sort()){
-    if(counts(d) && lows[d] <= mark.level) return {date: d, low: lows[d]};
+function findFill(mark, plan, low, liveDate){
+  const placed = new Date(mark.placedAt || 0);
+  const day = etDateStr(placed);
+  const hour = +new Intl.DateTimeFormat("en-US", {timeZone: "America/New_York", hour: "numeric", hourCycle: "h23"}).format(placed);
+  const counts = d => (d > day || (d === day && hour < 16)) && d > (mark.notFilledThrough || "");
+  const lows = plan.lows || {}, ext = plan.extLows || {};
+  for(const d of [...new Set([...Object.keys(lows), ...Object.keys(ext)])].sort()){
+    if(!counts(d)) continue;
+    if(lows[d] <= mark.level) return {date: d, low: lows[d]};
+    if(d > day && ext[d] <= mark.level) return {date: d, low: ext[d], ext: true};
   }
   if(isFinite(low) && low <= mark.level && counts(liveDate)) return {date: liveDate, low};
   return null;
@@ -409,11 +416,11 @@ function orderState(plan, price, ticks, dayLow, liveDate){
   // it filled in the first session since you placed it whose low reached
   // THAT price. A fill belongs to the period it happened in.
   const mark = ticks["order|" + plan.ticker] || null;
-  const fill = mark ? findFill(mark, plan.lows || {}, low, liveDate) : null;
+  const fill = mark ? findFill(mark, plan, low, liveDate) : null;
   let filled = null;
   if(fill){
     filled = {id: "order-" + mark.level, level: mark.level, mult: mark.mult, amount: mark.amount,
-              source: "your limit order", hit: fill.date, low: fill.low};
+              source: "your limit order", hit: fill.date, low: fill.low, ext: fill.ext};
     if(fill.date >= plan.start) usedLevels.push(mark.level);
   }
   // A rung within ORDER_AMEND_PCT of a level you already used is the same
@@ -530,7 +537,7 @@ function renderOrderSheet(ticks){
     }
     if(st.filled){
       lines.push(line("filled",
-        '✓ Your ' + fmtLivePrice(st.filled.level) + ' order filled ' + st.filled.hit + ' (low ' + fmtLivePrice(st.filled.low) +
+        '✓ Your ' + fmtLivePrice(st.filled.level) + ' order filled ' + st.filled.hit + ' (' + (st.filled.ext ? 'pre/after-hours ' : '') + 'low ' + fmtLivePrice(st.filled.low) +
         ')' + (st.filled.hit >= plan.start ? ' &mdash; counts as a buy this period' : ''),
         [["not-filled", "not filled"]]));
     }
@@ -1354,7 +1361,8 @@ def order_plan(ticker: str, s: dict, rules: dict) -> dict | None:
     period = s.get("period") or {}
     return {"ticker": ticker, "tier": s.get("tier"), "rungs": rungs,
             "refresh": period.get("type"), "start": period.get("start_date") or "",
-            "reset": next_reset(period), "lows": s.get("daily_lows") or {}}
+            "reset": next_reset(period), "lows": s.get("daily_lows") or {},
+            "extLows": s.get("extended_lows") or {}}
 
 
 def export_plans(stocks_state: dict, stocks_cfg: dict, rules: dict) -> dict:
@@ -1379,6 +1387,7 @@ def export_plans(stocks_state: dict, stocks_cfg: dict, rules: dict) -> dict:
             "start": (s.get("period") or {}).get("start_date") or "",
             "rungs": (plan or {}).get("rungs", []),
             "lows": (plan or {}).get("lows", {}),
+            "extLows": (plan or {}).get("extLows", {}),
             "sells": sells,
         }
     return {"currency": rules.get("currency", "SGD"), "stocks": out}
