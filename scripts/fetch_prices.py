@@ -1,9 +1,10 @@
 """Fetch daily close-price history for a ticker.
 
 Runs on GitHub Actions (which has normal internet access) rather than in the
-Claude sandbox, which blocks egress to arbitrary hosts. Tries stooq.com first
-(simple CSV, no key, rarely rate-limited), falls back to Yahoo Finance's
-public chart endpoint.
+Claude sandbox, which blocks egress to arbitrary hosts. Tries Yahoo Finance's
+public chart endpoint first, falls back to stooq.com. (Stooq used to be first;
+by December 2026 it timed out for every ticker, about 40s each, stretching a
+run to 20 minutes.)
 
 Caches the merged history to data/prices/<TICKER>.csv so re-runs are cheap
 and so a transient fetch failure can fall back to the last known-good data
@@ -14,6 +15,7 @@ import datetime as dt
 import io
 import json
 import sys
+import urllib.error
 import urllib.request
 from zoneinfo import ZoneInfo
 
@@ -26,6 +28,11 @@ HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; moomooinvest-dca-bot/1.0)"}
 
 class FetchError(Exception):
     pass
+
+
+# Sources that could not be reached in this run. Asking again for each of the
+# remaining tickers would only wait out the same timeout.
+_unreachable: set[str] = set()
 
 
 def _fetch_stooq(ticker: str) -> list[tuple[dt.date, float]]:
@@ -182,11 +189,11 @@ def get_history(ticker: str) -> tuple[list[tuple[dt.date, float]], str | None]:
     source's value winning for a date both cover, rather than the first
     non-throwing source being taken whole. Two reasons:
 
-    1. A source can succeed and still be behind. stooq publishes US end-of-day
-       data on a lag, so on 2026-09-21 it returned a perfectly valid series
-       that simply stopped at the 18th -- no exception, so Yahoo (which had
-       the 21st) was never consulted and the dashboard sat on Friday's close
-       through Monday night. Each source is now checked against
+    1. A source can succeed and still be behind: on 2026-09-21 stooq (then
+       asked first) returned a perfectly valid series that simply stopped at
+       the 18th -- no exception, so Yahoo (which had the 21st) was never
+       consulted and the dashboard sat on Friday's close through Monday
+       night. Each source is now checked against
        last_expected_session and the next one is tried if it's behind.
     2. Overwriting the cache with one source's window silently discards
        history that source happens not to cover, which matters because MA250
@@ -202,9 +209,17 @@ def get_history(ticker: str) -> tuple[list[tuple[dt.date, float]], str | None]:
     cutoff = last_expected_session(dt.datetime.now(dt.timezone.utc).astimezone(NY))
     fetched_any = False
 
-    for fetcher, name in ((_fetch_stooq, "stooq"), (_fetch_yahoo, "yahoo")):
+    for fetcher, name in ((_fetch_yahoo, "yahoo"), (_fetch_stooq, "stooq")):
+        if name in _unreachable:
+            errors.append(f"{name}: unreachable earlier in this run")
+            continue
         try:
             rows = fetcher(ticker)
+        except OSError as exc:  # timeouts, connection errors, HTTP errors
+            errors.append(f"{name}: {exc}")
+            if not isinstance(exc, urllib.error.HTTPError):
+                _unreachable.add(name)
+            continue
         except Exception as exc:  # noqa: BLE001
             errors.append(f"{name}: {exc}")
             continue
